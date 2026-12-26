@@ -26,10 +26,13 @@
             @endforeach
         </nav>
 
-        <x-button variant="accent" :href="url('/produk')" class="hidden md:inline-flex shrink-0">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
-            Produk TEFA
-        </x-button>
+        {{-- Dibungkus div: kelas `hidden` pada x-button kalah dari `inline-flex` bawaan komponen --}}
+        <div class="hidden md:block shrink-0">
+            <x-button variant="accent" :href="url('/produk')">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+                Produk TEFA
+            </x-button>
+        </div>
 
         {{-- Tombol hamburger (mobile) --}}
         <button type="button" @click="open = !open" :aria-expanded="open" aria-controls="menu-mobile" aria-label="Buka menu navigasi"
