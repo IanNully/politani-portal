@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-display: 'Ubuntu', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Ubuntu Sans Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --color-primary: #1B4332;
+    --color-on-primary: #FFFFFF;
+    --color-primary-container: #CFFBE2;
+    --color-on-primary-container: #002114;
+
+    --color-secondary: #2D6A4F;
+    --color-on-secondary: #FFFFFF;
+    --color-secondary-container: #B1F0CE;
+    --color-on-secondary-container: #002114;
+
+    --color-accent: #D97706;
+    --color-on-accent: #111827;
+    --color-accent-container: #FFEDE3;
+    --color-on-accent-container: #2F1500;
+
+    --color-background: #F8FAF8;
+    --color-on-background: #111827;
+    --color-surface: #FFFFFF;
+    --color-on-surface: #111827;
+    --color-surface-variant: #EBF3EC;
+    --color-on-surface-variant: #4B5563;
+    --color-outline: #8B938D;
+    --color-outline-variant: #DDE4DE;
+
+    --color-status-available: #DCFCE7;
+    --color-on-status-available: #166534;
+    --color-status-soldout: #FEE2E2;
+    --color-on-status-soldout: #991B1B;
+    --color-status-draft: #F3F4F6;
+    --color-on-status-draft: #374151;
+
+    --color-whatsapp: #15803D;
+    --color-on-whatsapp: #FFFFFF;
+    --color-danger: #DC2626;
+    --color-on-danger: #FFFFFF;
+}
+
+@layer base {
+    body {
+        @apply bg-background text-on-background font-sans antialiased;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
