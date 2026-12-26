@@ -1,0 +1,78 @@
+<!-- Component: Card (Containment) -->
+<!-- Variant: Elevated -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="bg-surface rounded-xl border border-outline-variant shadow-sm p-6 flex flex-col gap-3"
+      >
+        <header class="flex items-start justify-between gap-3">
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Teknologi Produksi Tanaman Hortikultura</h3>
+          <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">D4</span>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Pendidikan vokasi sarjana terapan yang berfokus pada budidaya hortikultura modern, hidroponik, dan manajemen mutu panen.
+          </p>
+        </div>
+      </article>
+    </div>
+
+<!-- Variant: Action -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="bg-surface rounded-xl border border-outline-variant shadow-sm p-5 flex flex-col gap-4"
+      >
+        <header class="flex items-start justify-between gap-2">
+          <div>
+            <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Pangan Olahan</span>
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kopi Robusta Bubuk 200 g</h3>
+          </div>
+          <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-status-available text-on-status-available font-label text-label-sm" data-design-text-token="label-sm">Tersedia</span>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">Rp38.000 / pack · Stok: 50</p>
+        </div>
+        <footer class="flex items-center gap-3 pt-2 border-t border-outline-variant">
+          <button type="button" class="flex-1 min-h-11 px-4 py-2 rounded-lg bg-surface-variant text-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Edit</span>
+          </button>
+          <button type="button" class="flex-1 min-h-11 px-4 py-2 rounded-lg bg-status-soldout text-on-status-soldout font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+            <span data-design-text-token="label-lg">Hapus</span>
+          </button>
+        </footer>
+      </article>
+    </div>
+
+<!-- Variant: Interactive -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#produk-detail"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="group bg-surface rounded-xl border border-outline-variant shadow-sm hover:shadow-md hover:border-secondary transition-shadow duration-state-change overflow-hidden flex flex-col"
+      >
+        <div class="aspect-[4/3] bg-surface-variant overflow-hidden">
+          <div class="w-full h-full flex items-center justify-center text-on-surface-variant">
+            <span class="material-symbols-outlined text-display-lg" aria-hidden="true">eco</span>
+          </div>
+        </div>
+        <div class="p-5 flex flex-col gap-2 flex-1">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-surface-variant text-secondary font-label text-label-sm" data-design-text-token="label-sm">Hasil Budidaya</span>
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-status-available text-on-status-available font-label text-label-sm" data-design-text-token="label-sm">Tersedia</span>
+          </div>
+          <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-state-change" data-design-text-token="title-md">Selada Hidroponik</h3>
+          <p class="font-label text-label-lg text-primary tabular-nums mt-auto pt-2" data-design-text-token="label-lg">Rp12.000 / pack</p>
+        </div>
+      </a>
+    </div>
+

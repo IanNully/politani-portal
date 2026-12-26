@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin TEFA (Mobile) — Politani Lembah Banua</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6e8a59b31dd4f9df===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4332',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#CFFBE2',
+        'on-primary-container': '#002114',
+        'secondary': '#2D6A4F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#B1F0CE',
+        'on-secondary-container': '#002114',
+        'accent': '#D97706',
+        'on-accent': '#111827',
+        'accent-container': '#FFEDE3',
+        'on-accent-container': '#2F1500',
+        'background': '#F8FAF8',
+        'on-background': '#111827',
+        'surface': '#FFFFFF',
+        'on-surface': '#111827',
+        'surface-variant': '#EBF3EC',
+        'on-surface-variant': '#4B5563',
+        'outline': '#8B938D',
+        'outline-variant': '#DDE4DE',
+        'status-available': '#DCFCE7',
+        'on-status-available': '#166534',
+        'status-soldout': '#FEE2E2',
+        'on-status-soldout': '#991B1B',
+        'status-draft': '#F3F4F6',
+        'on-status-draft': '#374151',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Ubuntu"', 'sans-serif'],
+        'headline': ['"Ubuntu"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Ubuntu Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased overflow-x-hidden">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Topbar Admin Mobile dengan Drawer -->
+    <header class="sticky top-0 z-40 bg-primary text-on-primary border-b border-secondary">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-3">
+        <a href="#dashboard" class="flex items-center gap-2.5 min-w-0">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MTYgMjU2IiB3aWR0aD0iOTE2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJMb2dvIFBvbGl0ZWtuaWsgUGVydGFuaWFuIE5lZ2VyaSBMZW1iYWggQmFudWEiPjx0aXRsZT5Mb2dvIFBvbGl0ZWtuaWsgUGVydGFuaWFuIE5lZ2VyaSBMZW1iYWggQmFudWE8L3RpdGxlPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDggOCkgc2NhbGUoMC40Njg3NSkiPjxkZWZzPjxjbGlwUGF0aCBpZD0iYyI+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyMjAiLz48L2NsaXBQYXRoPjwvZGVmcz4KPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyNDQiIGZpbGw9IiNGNkY3RTgiLz4KPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyMjAiIGZpbGw9IiNGNkY3RTgiLz4KPGcgY2xpcC1wYXRoPSJ1cmwoI2MpIj4KPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjYyIiByPSIxMjgiIGZpbGw9IiNGNEI2M0EiLz4KPHBhdGggZD0iTTIwIDI2OEMxMDggMjUyIDE4OCAyOTIgMjU2IDM2NlY0OTBIMjBaIiBmaWxsPSIjMkU4QjQ1Ii8+CjxwYXRoIGQ9Ik00OTIgMjY4QzQwNCAyNTIgMzI0IDI5MiAyNTYgMzY2VjQ5MEg0OTJaIiBmaWxsPSIjNzhCODMzIi8+CjxwYXRoIGQ9Ik0yNTEgMzYyQzI2MiAzODggMjM2IDQwMiAyMDggNDE4QzE3NiA0MzYgMTY4IDQ1NiAxNjAgNDkwSDMzOEMzMzAgNDU2IDI5MCA0NDYgMjY4IDQzNkMyNTQgNDI5IDI1OCA0MjAgMjc0IDQxMEMzMDAgMzk0IDI5MCAzNzYgMjYxIDM2MloiIGZpbGw9IiMyMjg3QTgiLz4KPC9nPgo8cGF0aCBkPSJNMjQ4IDM2NkMyNDggMzE4IDI0NyAyNzQgMjQ4IDIzMkwyNjIgMjI0QzI2NSAyNzAgMjY0IDMxOCAyNjQgMzY2WiIgZmlsbD0iIzBFNEEyQiIvPgo8cGF0aCBkPSJNMjUyIDI4MkMxOTIgMjg4IDE0NCAyNTAgMTM2IDE4MkMyMDQgMTc0IDI1MiAyMTQgMjUyIDI4MloiIGZpbGw9IiMwRTRBMkIiLz4KPHBhdGggZD0iTTI2MCAyMzJDMjU2IDE1NCAzMDQgMTAwIDM4NiA5OEMzOTIgMTc4IDM0MCAyMzIgMjYwIDIzMloiIGZpbGw9IiMwRTRBMkIiLz48L2c+PGcgZmlsbD0iI0NGRTZBOCI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjkwLjAwIDEwMykgc2NhbGUoMC4wMzEwMCAtMC4wMzEwMCkiIGQ9Ik03NyAwVjc0NUgzNDhRNDIzIDc0NSA0ODAuNSA3MTcuNVE1MzggNjkwIDU3MC4wIDYzNy41UTYwMiA1ODUgNjAyIDUxMlE2MDIgNDQwIDU2OS41IDM4OC4wUTUzNyAzMzYgNDgwLjAgMzA4LjBRNDIzIDI4MCAzNDggMjgwSDE5NVYwWk0xOTUgMzg1SDM1MVEzOTEgMzg1IDQyMS4wIDQwMS4wUTQ1MSA0MTcgNDY4LjAgNDQ1LjVRNDg1IDQ3NCA0ODUgNTEzUTQ4NSA1NTIgNDY4LjAgNTgwLjVRNDUxIDYwOSA0MjEuMCA2MjQuNVEzOTEgNjQwIDM1MSA2NDBIMTk1WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMxMS42MyAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNNDM5IC0xMlEzNTggLTEyIDI4OC41IDE3LjBRMjE5IDQ2IDE2Ni41IDk4LjBRMTE0IDE1MCA4NC41IDIyMC4wUTU1IDI5MCA1NSAzNzNRNTUgNDU2IDg0LjUgNTI2LjVRMTE0IDU5NyAxNjYuMCA2NDguNVEyMTggNzAwIDI4OC4wIDcyOC41UTM1OCA3NTcgNDM5IDc1N1E1MjEgNzU3IDU5MC41IDcyOC41UTY2MCA3MDAgNzEyLjUgNjQ4LjBRNzY1IDU5NiA3OTQuMCA1MjYuMFE4MjMgNDU2IDgyMyAzNzNRODIzIDI5MCA3OTMuNSAyMjAuMFE3NjQgMTUwIDcxMi4wIDk4LjBRNjYwIDQ2IDU5MC4wIDE3LjBRNTIwIC0xMiA0MzkgLTEyWk00MzkgOTZRNDk3IDk2IDU0NS41IDExNy4wUTU5NCAxMzggNjMwLjAgMTc1LjVRNjY2IDIxMyA2ODYuMCAyNjMuNVE3MDYgMzE0IDcwNiAzNzNRNzA2IDQzMiA2ODYuMCA0ODIuMFE2NjYgNTMyIDYzMC4wIDU3MC4wUTU5NCA2MDggNTQ1LjUgNjI5LjBRNDk3IDY1MCA0MzkgNjUwUTM4MSA2NTAgMzMyLjUgNjI5LjBRMjg0IDYwOCAyNDguMCA1NzAuMFEyMTIgNTMyIDE5Mi41IDQ4Mi4wUTE3MyA0MzIgMTczIDM3M1ExNzMgMzE0IDE5Mi41IDI2My41UTIxMiAyMTMgMjQ4LjAgMTc1LjVRMjg0IDEzOCAzMzMuMCAxMTcuMFEzODIgOTYgNDM5IDk2WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM0MC40NCAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNNzcgMFY3NDVIMTk1VjEwNUg1MTdWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNTguNzUgMTAzKSBzY2FsZSgwLjAzMTAwIC0wLjAzMTAwKSIgZD0iTTc3IDBWNzQ1SDE5NVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM2OC43OCAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNMjA5IDBWNjQwSDExVjc0NUg1MjFWNjQwSDMyNlYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4Ni44OCAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNNzcgMFY3NDVINTY4VjY0MEgxOTVWNDI2SDU0OFYzMjFIMTk1VjEwNUg1NjhWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDcuMTEgMTAzKSBzY2FsZSgwLjAzMTAwIC0wLjAzMTAwKSIgZD0iTTc3IDBWNzQ1SDE5NVYzODlMNTAxIDc0NUg2NDhMMzg0IDQzNkw2NjAgMEg1MjFMMzAzIDM0MUwxOTUgMjE1VjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDI5LjUxIDEwMykgc2NhbGUoMC4wMzEwMCAtMC4wMzEwMCkiIGQ9Ik03NyAwVjc0NUgxNzJMNTQ1IDIzMFY3NDVINjYyVjBINTY3TDE5NSA1MjFWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0NTQuMDIgMTAzKSBzY2FsZSgwLjAzMTAwIC0wLjAzMTAwKSIgZD0iTTc3IDBWNzQ1SDE5NVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ2NC4wNSAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNNzcgMFY3NDVIMTk1VjM4OUw1MDEgNzQ1SDY0OEwzODQgNDM2TDY2MCAwSDUyMUwzMDMgMzQxTDE5NSAyMTVWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0OTMuNDggMTAzKSBzY2FsZSgwLjAzMTAwIC0wLjAzMTAwKSIgZD0iTTc3IDBWNzQ1SDM0OFE0MjMgNzQ1IDQ4MC41IDcxNy41UTUzOCA2OTAgNTcwLjAgNjM3LjVRNjAyIDU4NSA2MDIgNTEyUTYwMiA0NDAgNTY5LjUgMzg4LjBRNTM3IDMzNiA0ODAuMCAzMDguMFE0MjMgMjgwIDM0OCAyODBIMTk1VjBaTTE5NSAzODVIMzUxUTM5MSAzODUgNDIxLjAgNDAxLjBRNDUxIDQxNyA0NjguMCA0NDUuNVE0ODUgNDc0IDQ4NSA1MTNRNDg1IDU1MiA0NjguMCA1ODAuNVE0NTEgNjA5IDQyMS4wIDYyNC41UTM5MSA2NDAgMzUxIDY0MEgxOTVaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTE1LjEwIDEwMykgc2NhbGUoMC4wMzEwMCAtMC4wMzEwMCkiIGQ9Ik03NyAwVjc0NUg1NjhWNjQwSDE5NVY0MjZINTQ4VjMyMUgxOTVWMTA1SDU2OFYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUzNS4zMyAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNNzcgMFY3NDVIMzQ4UTQyMyA3NDUgNDgwLjAgNzE3LjVRNTM3IDY5MCA1NjkuNSA2MzcuNVE2MDIgNTg1IDYwMiA1MTJRNjAyIDQzNSA1NjMuNSAzODAuMFE1MjUgMzI1IDQ2MCAzMDBMNjMyIDBINDk4TDM0MCAyODBIMTk1VjBaTTE5NSAzODVIMzUwUTM5MSAzODUgNDIxLjAgNDAxLjBRNDUxIDQxNyA0NjcuNSA0NDUuNVE0ODQgNDc0IDQ4NC4wIDUxMy4wUTQ4NCA1NTIgNDY3LjUgNTgwLjVRNDUxIDYwOSA0MjEuMCA2MjQuNVEzOTEgNjQwIDM1MCA2NDBIMTk1WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU1Ny4yMSAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNMjA5IDBWNjQwSDExVjc0NUg1MjFWNjQwSDMyNlYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU3NS4zMCAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNMTEgMCAyNzMgNzQ1SDQxOUw2ODEgMEg1NTVMNDk4IDE2N0gxOTVMMTM3IDBaTTIyOSAyNzJINDYyTDM0NiA2MTRaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTk4LjM1IDEwMykgc2NhbGUoMC4wMzEwMCAtMC4wMzEwMCkiIGQ9Ik03NyAwVjc0NUgxNzJMNTQ1IDIzMFY3NDVINjYyVjBINTY3TDE5NSA1MjFWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MjIuODYgMTAzKSBzY2FsZSgwLjAzMTAwIC0wLjAzMTAwKSIgZD0iTTc3IDBWNzQ1SDE5NVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYzMi44OSAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNMTEgMCAyNzMgNzQ1SDQxOUw2ODEgMEg1NTVMNDk4IDE2N0gxOTVMMTM3IDBaTTIyOSAyNzJINDYyTDM0NiA2MTRaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjU1Ljk0IDEwMykgc2NhbGUoMC4wMzEwMCAtMC4wMzEwMCkiIGQ9Ik03NyAwVjc0NUgxNzJMNTQ1IDIzMFY3NDVINjYyVjBINTY3TDE5NSA1MjFWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2ODcuNDggMTAzKSBzY2FsZSgwLjAzMTAwIC0wLjAzMTAwKSIgZD0iTTc3IDBWNzQ1SDE3Mkw1NDUgMjMwVjc0NUg2NjJWMEg1NjdMMTk1IDUyMVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcxMS45OSAxMDMpIHNjYWxlKDAuMDMxMDAgLTAuMDMxMDApIiBkPSJNNzcgMFY3NDVINTY4VjY0MEgxOTVWNDI2SDU0OFYzMjFIMTk1VjEwNUg1NjhWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MzIuMjIgMTAzKSBzY2FsZSgwLjAzMTAwIC0wLjAzMTAwKSIgZD0iTTQyNiAtMTJRMzQ3IC0xMiAyNzkuNSAxNy4wUTIxMiA0NiAxNjEuNSA5Ny41UTExMSAxNDkgODMuMCAyMTkuMFE1NSAyODkgNTUgMzczUTU1IDQ1NiA4Mi41IDUyNi41UTExMCA1OTcgMTYwLjAgNjQ4LjVRMjEwIDcwMCAyNzcuMCA3MjguNVEzNDQgNzU3IDQyNCA3NTdRNTAzIDc1NyA1NjUuNSA3MzAuMFE2MjggNzAzIDY3MS4wIDY1OS41UTcxNCA2MTYgNzMzIDU2NUw2MjggNTE0UTYwNSA1NzUgNTUyLjAgNjEyLjVRNDk5IDY1MCA0MjQgNjUwUTM1MCA2NTAgMjkzLjAgNjE1LjBRMjM2IDU4MCAyMDQuNSA1MTguMFExNzMgNDU2IDE3My4wIDM3My4wUTE3MyAyOTAgMjA1LjUgMjI3LjVRMjM4IDE2NSAyOTUuMCAxMzAuNVEzNTIgOTYgNDI2IDk2UTQ4OCA5NiA1MzkuNSAxMjEuNVE1OTEgMTQ3IDYyMi4wIDE5My41UTY1MyAyNDAgNjUzIDMwMlYzMDVINDI0VjQwNUg3NzBWMzM1UTc3MCAyNTMgNzQyLjAgMTg4LjVRNzE0IDEyNCA2NjYuMCA3OS4wUTYxOCAzNCA1NTYuMCAxMS4wUTQ5NCAtMTIgNDI2IC0xMloiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NTkuMDIgMTAzKSBzY2FsZSgwLjAzMTAwIC0wLjAzMTAwKSIgZD0iTTc3IDBWNzQ1SDU2OFY2NDBIMTk1VjQyNkg1NDhWMzIxSDE5NVYxMDVINTY4VjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzc5LjI1IDEwMykgc2NhbGUoMC4wMzEwMCAtMC4wMzEwMCkiIGQ9Ik03NyAwVjc0NUgzNDhRNDIzIDc0NSA0ODAuMCA3MTcuNVE1MzcgNjkwIDU2OS41IDYzNy41UTYwMiA1ODUgNjAyIDUxMlE2MDIgNDM1IDU2My41IDM4MC4wUTUyNSAzMjUgNDYwIDMwMEw2MzIgMEg0OThMMzQwIDI4MEgxOTVWMFpNMTk1IDM4NUgzNTBRMzkxIDM4NSA0MjEuMCA0MDEuMFE0NTEgNDE3IDQ2Ny41IDQ0NS41UTQ4NCA0NzQgNDg0LjAgNTEzLjBRNDg0IDU1MiA0NjcuNSA1ODAuNVE0NTEgNjA5IDQyMS4wIDYyNC41UTM5MSA2NDAgMzUwIDY0MEgxOTVaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODAxLjEzIDEwMykgc2NhbGUoMC4wMzEwMCAtMC4wMzEwMCkiIGQ9Ik03NyAwVjc0NUgxOTVWMFoiLz48L2c+PGcgZmlsbD0iI0ZGRkZGRiI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjg2LjAwIDE4OCkgc2NhbGUoMC4wODYwMCAtMC4wODYwMCkiIGQ9Ik02NiAwVjc0NUgyMjFWMTM1SDUzNlYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMzMi4wNCAxODgpIHNjYWxlKDAuMDg2MDAgLTAuMDg2MDApIiBkPSJNMzE4IC0xMlEyMzEgLTEyIDE2Ny4wIDI2LjVRMTAzIDY1IDY4LjAgMTMwLjBRMzMgMTk1IDMzIDI3NFEzMyAzNTYgNjkuNSA0MjAuMFExMDYgNDg0IDE2OC4wIDUyMS4wUTIzMCA1NTggMzA4IDU1OFEzNzMgNTU4IDQyMy4wIDUzNy41UTQ3MyA1MTcgNTA3LjUgNDgwLjBRNTQyIDQ0MyA1NjAuMCAzOTQuNVE1NzggMzQ2IDU3OCAyODlRNTc4IDI3MyA1NzYuNSAyNTcuNVE1NzUgMjQyIDU3MSAyMzFIMTg5UTE5MSAyMTAgMTk5IDE5MlEyMTQgMTU3IDI0NS4wIDEzNy41UTI3NiAxMTggMzIwIDExOFEzNjAgMTE4IDM4OC41IDEzNC4wUTQxNyAxNTAgNDMzIDE3OEw1NTMgMTIxUTUzNyA4MSA1MDIuNSA1MS4wUTQ2OCAyMSA0MjEuMCA0LjVRMzc0IC0xMiAzMTggLTEyWk0xOTIgMzQxSDQxOVE0MTggMzU0IDQxNCAzNjZRNDAzIDM5OSAzNzUuNSA0MTguNVEzNDggNDM4IDMwOCA0MzhRMjY5IDQzOCAyNDEuMCA0MTkuMFEyMTMgNDAwIDE5OSAzNjNRMTk1IDM1MyAxOTIgMzQxWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4My41OSAxODgpIHNjYWxlKDAuMDg2MDAgLTAuMDg2MDApIiBkPSJNNTUgMFY1NDZIMTk1VjQ4MFEyMTAgNTEwIDIzOCA1MjhRMjg0IDU1OCAzNDggNTU4UTQxNiA1NTggNDY4IDUyNFE0OTggNTAzIDUxNCA0NzVRNTM2IDUwNyA1NjYgNTI2UTYxNiA1NTggNjgzIDU1OFE3NDIgNTU4IDc4Ny41IDUzMi4wUTgzMyA1MDYgODU5LjAgNDU5LjVRODg1IDQxMyA4ODUgMzUxVjBINzM1VjMxOVE3MzUgMzUxIDcyMy41IDM3NC4wUTcxMiAzOTcgNjkxLjAgNDEwLjBRNjcwIDQyMyA2NDAgNDIzUTYxMSA0MjMgNTg5LjUgNDEwLjBRNTY4IDM5NyA1NTYuNSAzNzQuMFE1NDUgMzUxIDU0NSAzMTlWMEgzOTVWMzE5UTM5NSAzNTEgMzgzLjUgMzc0LjBRMzcyIDM5NyAzNTEuMCA0MTAuMFEzMzAgNDIzIDMwMCA0MjNRMjcxIDQyMyAyNDkuNSA0MTAuMFEyMjggMzk3IDIxNi41IDM3NC4wUTIwNSAzNTEgMjA1IDMxOVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ2Mi40OCAxODgpIHNjYWxlKDAuMDg2MDAgLTAuMDg2MDApIiBkPSJNMzYxIC0xMlEzMDUgLTEyIDI1OCA5UTIyMSAyNCAxOTUgNTJWMEg1NVY3NTdIMjA1VjUwMFEyMjYgNTIxIDI1NiA1MzZRMzAyIDU1OCAzNjIgNTU4UTQ0MCA1NTggNTAzLjAgNTIwLjBRNTY2IDQ4MiA2MDMuMCA0MTcuNVE2NDAgMzUzIDY0MCAyNzNRNjQwIDE5NCA2MDMuNSAxMjkuMFE1NjcgNjQgNTA0LjAgMjYuMFE0NDEgLTEyIDM2MSAtMTJaTTM0MyAxMjNRMzg1IDEyMyA0MTcuMCAxNDIuMFE0NDkgMTYxIDQ2Ny4wIDE5NS4wUTQ4NSAyMjkgNDg1LjAgMjczLjBRNDg1IDMxNyA0NjcuMCAzNTAuNVE0NDkgMzg0IDQxNy4wIDQwMy41UTM4NSA0MjMgMzQzIDQyM1EzMDMgNDIzIDI3MS41IDQwNC4wUTI0MCAzODUgMjIyLjUgMzUxLjBRMjA1IDMxNyAyMDUuMCAyNzMuMFEyMDUgMjI5IDIyMi41IDE5NS4wUTI0MCAxNjEgMjcxLjUgMTQyLjBRMzAzIDEyMyAzNDMgMTIzWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxOS4zNiAxODgpIHNjYWxlKDAuMDg2MDAgLTAuMDg2MDApIiBkPSJNMjI0IC0xMlExNjUgLTEyIDEyMi4wIDcuMFE3OSAyNiA1Ni4wIDYxLjVRMzMgOTcgMzMgMTQ2UTMzIDE5MiA1NC4wIDIyNy41UTc1IDI2MyAxMTguNSAyODcuMFExNjIgMzExIDIyNyAzMjFMMzc4IDM0NVYzNjBRMzc4IDM5MSAzNTMuNSA0MTIuMFEzMjkgNDMzIDI4NyA0MzNRMjQ3IDQzMyAyMTYuNSA0MTEuMFExODYgMzg5IDE3MiAzNTNMNTIgNDEwUTY4IDQ1NiAxMDMuMCA0ODkuMFExMzggNTIyIDE4Ny4wIDU0MC4wUTIzNiA1NTggMjk0IDU1OFEzNjMgNTU4IDQxNi4wIDUzMy4wUTQ2OSA1MDggNDk4LjUgNDYzLjVRNTI4IDQxOSA1MjggMzYwVjBIMzg4VjUyUTM3OSA0MiAzNjkgMzVRMzQwIDExIDMwNC4wIC0wLjVRMjY4IC0xMiAyMjQgLTEyWk0zNzggMjM1IDI1NCAyMTNRMjIyIDIwNyAyMDUuMCAxOTIuNVExODggMTc4IDE4OCAxNTFRMTg4IDEyNiAyMDcuMCAxMTIuMFEyMjYgOTggMjU0IDk4UTI5MSA5OCAzMTkuMCAxMTQuMFEzNDcgMTMwIDM2Mi41IDE1Ny41UTM3OCAxODUgMzc4IDIxOFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjguNTAgMTg4KSBzY2FsZSgwLjA4NjAwIC0wLjA4NjAwKSIgZD0iTTU1IDBWNzU3SDIwNVY0OTZRMjIyIDUyMCAyNDkgNTM1UTI5MSA1NTggMzQ4IDU1OFE0MTAgNTU4IDQ1Ni41IDUzMi4wUTUwMyA1MDYgNTI5LjAgNDU5LjVRNTU1IDQxMyA1NTUgMzUxVjBINDA1VjMxOVE0MDUgMzUxIDM5Mi41IDM3NC4wUTM4MCAzOTcgMzU3LjUgNDEwLjBRMzM1IDQyMyAzMDUgNDIzUTI3NiA0MjMgMjUzLjAgNDEwLjBRMjMwIDM5NyAyMTcuNSAzNzQuMFEyMDUgMzUxIDIwNSAzMTlWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MzMuNDkgMTg4KSBzY2FsZSgwLjA4NjAwIC0wLjA4NjAwKSIgZD0iTTY2IDBWNzQ1SDM4MVE0NTggNzQ1IDUxMy4wIDcxOS4wUTU2OCA2OTMgNTk3LjAgNjQ0LjVRNjI2IDU5NiA2MjYgNTI3UTYyNiA0NzggNTk5IDQzNFE1ODkgNDE3IDU3NCA0MDJRNTg5IDM5MiA2MDEgMzgwUTYzMyAzNDggNjQ1LjAgMzEwLjVRNjU3IDI3MyA2NTcgMjMyUTY1NyAxMjIgNTg0LjAgNjEuMFE1MTEgMCAzODEgMFpNMjIxIDEzNUgzOTlRNDQ2IDEzNSA0NzQuMCAxNjIuMFE1MDIgMTg5IDUwMiAyMzJRNTAyIDI3NiA0NzQuMCAzMDMuMFE0NDYgMzMwIDM5OSAzMzBIMjIxWk0yMjEgNDY1SDM5MlE0MjggNDY1IDQ0OS41IDQ4NS41UTQ3MSA1MDYgNDcxLjAgNTQwLjBRNDcxIDU3NCA0NDkuNSA1OTQuNVE0MjggNjE1IDM5MiA2MTVIMjIxWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDY5MS44MyAxODgpIHNjYWxlKDAuMDg2MDAgLTAuMDg2MDApIiBkPSJNMjI0IC0xMlExNjUgLTEyIDEyMi4wIDcuMFE3OSAyNiA1Ni4wIDYxLjVRMzMgOTcgMzMgMTQ2UTMzIDE5MiA1NC4wIDIyNy41UTc1IDI2MyAxMTguNSAyODcuMFExNjIgMzExIDIyNyAzMjFMMzc4IDM0NVYzNjBRMzc4IDM5MSAzNTMuNSA0MTIuMFEzMjkgNDMzIDI4NyA0MzNRMjQ3IDQzMyAyMTYuNSA0MTEuMFExODYgMzg5IDE3MiAzNTNMNTIgNDEwUTY4IDQ1NiAxMDMuMCA0ODkuMFExMzggNTIyIDE4Ny4wIDU0MC4wUTIzNiA1NTggMjk0IDU1OFEzNjMgNTU4IDQxNi4wIDUzMy4wUTQ2OSA1MDggNDk4LjUgNDYzLjVRNTI4IDQxOSA1MjggMzYwVjBIMzg4VjUyUTM3OSA0MiAzNjkgMzVRMzQwIDExIDMwNC4wIC0wLjVRMjY4IC0xMiAyMjQgLTEyWk0zNzggMjM1IDI1NCAyMTNRMjIyIDIwNyAyMDUuMCAxOTIuNVExODggMTc4IDE4OCAxNTFRMTg4IDEyNiAyMDcuMCAxMTIuMFEyMjYgOTggMjU0IDk4UTI5MSA5OCAzMTkuMCAxMTQuMFEzNDcgMTMwIDM2Mi41IDE1Ny41UTM3OCAxODUgMzc4IDIxOFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NDAuOTcgMTg4KSBzY2FsZSgwLjA4NjAwIC0wLjA4NjAwKSIgZD0iTTU1IDBWNTQ2SDE5NVY0ODBRMjE0IDUxNSAyNDkgNTM1UTI5MSA1NTggMzQ4IDU1OFE0MTAgNTU4IDQ1Ni41IDUzMi4wUTUwMyA1MDYgNTI5LjAgNDU5LjVRNTU1IDQxMyA1NTUgMzUxVjBINDA1VjMxOVE0MDUgMzUxIDM5Mi41IDM3NC4wUTM4MCAzOTcgMzU3LjUgNDEwLjBRMzM1IDQyMyAzMDUgNDIzUTI3NiA0MjMgMjUzLjAgNDEwLjBRMjMwIDM5NyAyMTcuNSAzNzQuMFEyMDUgMzUxIDIwNSAzMTlWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3OTEuNDggMTg4KSBzY2FsZSgwLjA4NjAwIC0wLjA4NjAwKSIgZD0iTTI1MSAtMTJRMTg1IC0xMiAxMzguNSAxNi41UTkyIDQ1IDY4LjAgOTYuMFE0NCAxNDcgNDQgMjE1VjU0NkgxOTRWMjI3UTE5NCAxOTYgMjA2LjUgMTcyLjVRMjE5IDE0OSAyNDIuMCAxMzYuMFEyNjUgMTIzIDI5NCAxMjNRMzI0IDEyMyAzNDYuNSAxMzYuMFEzNjkgMTQ5IDM4MS41IDE3Mi41UTM5NCAxOTYgMzk0IDIyN1Y1NDZINTQ0VjBINDA0VjY2UTM4NSAzMSAzNTEgMTJRMzA4IC0xMiAyNTEgLTEyWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDg0Mi4wMCAxODgpIHNjYWxlKDAuMDg2MDAgLTAuMDg2MDApIiBkPSJNMjI0IC0xMlExNjUgLTEyIDEyMi4wIDcuMFE3OSAyNiA1Ni4wIDYxLjVRMzMgOTcgMzMgMTQ2UTMzIDE5MiA1NC4wIDIyNy41UTc1IDI2MyAxMTguNSAyODcuMFExNjIgMzExIDIyNyAzMjFMMzc4IDM0NVYzNjBRMzc4IDM5MSAzNTMuNSA0MTIuMFEzMjkgNDMzIDI4NyA0MzNRMjQ3IDQzMyAyMTYuNSA0MTEuMFExODYgMzg5IDE3MiAzNTNMNTIgNDEwUTY4IDQ1NiAxMDMuMCA0ODkuMFExMzggNTIyIDE4Ny4wIDU0MC4wUTIzNiA1NTggMjk0IDU1OFEzNjMgNTU4IDQxNi4wIDUzMy4wUTQ2OSA1MDggNDk4LjUgNDYzLjVRNTI4IDQxOSA1MjggMzYwVjBIMzg4VjUyUTM3OSA0MiAzNjkgMzVRMzQwIDExIDMwNC4wIC0wLjVRMjY4IC0xMiAyMjQgLTEyWk0zNzggMjM1IDI1NCAyMTNRMjIyIDIwNyAyMDUuMCAxOTIuNVExODggMTc4IDE4OCAxNTFRMTg4IDEyNiAyMDcuMCAxMTIuMFEyMjYgOTggMjU0IDk4UTI5MSA5OCAzMTkuMCAxMTQuMFEzNDcgMTMwIDM2Mi41IDE1Ny41UTM3OCAxODUgMzc4IDIxOFoiLz48L2c+PC9zdmc+Cg==" alt="Politani Lembah Banua" class="h-9 w-auto object-contain" data-stitch-original-src="734525f5ed19ce39===../../uploads/logo-horizontal-putih-eb60d2.svg">
+        </a>
+
+        <button id="admin-menu-toggle" type="button" aria-label="Buka menu navigasi admin" aria-expanded="false" class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-secondary text-on-secondary shrink-0" onclick="const nav = document.getElementById(&#39;admin-mobile-drawer&#39;); const open = !nav.classList.contains(&#39;hidden&#39;); nav.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <nav id="admin-mobile-drawer" aria-label="Navigasi Admin Mobile" class="hidden border-t border-secondary bg-primary px-gutter-md py-gutter-md flex flex-col gap-2">
+        <a href="#dashboard" aria-current="page" class="min-h-11 px-3 flex items-center gap-3 rounded-lg bg-secondary text-on-secondary font-label text-label-lg" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="#kelola-produk" class="min-h-11 px-3 flex items-center gap-3 rounded-lg text-primary-container font-label text-label-lg" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+          <span>Kelola Produk</span>
+        </a>
+        <a href="#portal-publik" target="_blank" rel="noopener" class="min-h-11 px-3 flex items-center justify-between gap-2 rounded-lg text-primary-container font-label text-label-lg" data-design-text-token="label-lg">
+          <span class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+            <span>Lihat Portal</span>
+          </span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+        </a>
+        <a href="#logout" class="min-h-11 px-3 flex items-center justify-center gap-2 rounded-lg border border-secondary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span>Logout</span>
+        </a>
+      </nav>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 px-gutter-md py-6 flex flex-col gap-6">
+
+      <!-- 2. Header Sapaan & Aksi Cepat -->
+      <section class="bg-surface rounded-xl border border-outline-variant shadow-sm p-4 flex flex-col gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">Panel Pengelola TEFA</span>
+          <h1 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+            Selamat datang, Admin TEFA
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Ringkasan katalog produk dan ketersediaan stok unit Teaching Factory.
+          </p>
+        </div>
+
+        <a href="#tambah-produk" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-lg bg-primary text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Tambah Produk</span>
+        </a>
+      </section>
+
+      <!-- 3. 4 Kartu Statistik (2x2 di mobile) -->
+      <section aria-labelledby="statistik-heading" class="flex flex-col gap-3">
+        <h2 id="statistik-heading" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Ringkasan Katalog</h2>
+
+        <div class="grid grid-cols-2 gap-3">
+          <article class="bg-surface rounded-xl border border-outline-variant shadow-sm p-4 flex flex-col gap-3">
+            <span class="w-10 h-10 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+            </span>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-display text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">12</span>
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Total Produk</span>
+            </div>
+          </article>
+
+          <article class="bg-surface rounded-xl border border-outline-variant shadow-sm p-4 flex flex-col gap-3">
+            <span class="w-10 h-10 rounded-lg bg-status-available text-on-status-available flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            </span>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-display text-headline-lg-mobile text-on-status-available" data-design-text-token="headline-lg-mobile">9</span>
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Produk Tersedia</span>
+            </div>
+          </article>
+
+          <article class="bg-surface rounded-xl border border-outline-variant shadow-sm p-4 flex flex-col gap-3">
+            <span class="w-10 h-10 rounded-lg bg-status-soldout text-on-status-soldout flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">cancel</span>
+            </span>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-display text-headline-lg-mobile text-on-status-soldout" data-design-text-token="headline-lg-mobile">2</span>
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Produk Habis</span>
+            </div>
+          </article>
+
+          <article class="bg-surface rounded-xl border border-outline-variant shadow-sm p-4 flex flex-col gap-3">
+            <span class="w-10 h-10 rounded-lg bg-status-draft text-on-status-draft flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+            </span>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-display text-headline-lg-mobile text-on-status-draft" data-design-text-token="headline-lg-mobile">1</span>
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Draft</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Kartu Pintasan Cepat -->
+      <section aria-labelledby="pintasan-heading" class="flex flex-col gap-3">
+        <h2 id="pintasan-heading" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Pintasan Cepat</h2>
+
+        <div class="flex flex-col gap-3">
+          <a href="#tambah-produk" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface rounded-xl border border-outline-variant shadow-sm p-4 flex items-center gap-4 min-h-11">
+            <span class="w-11 h-11 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+            </span>
+            <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Tambah Produk Baru</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Input produk atau jasa baru ke katalog.</p>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <a href="#kelola-produk" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface rounded-xl border border-outline-variant shadow-sm p-4 flex items-center gap-4 min-h-11">
+            <span class="w-11 h-11 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">list_alt</span>
+            </span>
+            <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kelola Daftar Produk</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Perbarui stok, harga, dan status produk.</p>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <a href="#portal-publik" target="_blank" rel="noopener" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface rounded-xl border border-outline-variant shadow-sm p-4 flex items-center gap-4 min-h-11">
+            <span class="w-11 h-11 rounded-lg bg-accent-container text-on-accent-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </span>
+            <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Lihat Portal Publik</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Buka halaman katalog publik di tab baru.</p>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant shrink-0" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+
+</body></html>

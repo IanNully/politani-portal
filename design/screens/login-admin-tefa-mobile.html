@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Pengelola TEFA (Mobile) — Politani Lembah Banua</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6e8a59b31dd4f9df===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4332',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#CFFBE2',
+        'on-primary-container': '#002114',
+        'secondary': '#2D6A4F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#B1F0CE',
+        'on-secondary-container': '#002114',
+        'accent': '#D97706',
+        'on-accent': '#111827',
+        'accent-container': '#FFEDE3',
+        'on-accent-container': '#2F1500',
+        'background': '#F8FAF8',
+        'on-background': '#111827',
+        'surface': '#FFFFFF',
+        'on-surface': '#111827',
+        'surface-variant': '#EBF3EC',
+        'on-surface-variant': '#4B5563',
+        'outline': '#8B938D',
+        'outline-variant': '#DDE4DE',
+        'status-available': '#DCFCE7',
+        'on-status-available': '#166534',
+        'status-soldout': '#FEE2E2',
+        'on-status-soldout': '#991B1B',
+        'status-draft': '#F3F4F6',
+        'on-status-draft': '#374151',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Ubuntu"', 'sans-serif'],
+        'headline': ['"Ubuntu"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Ubuntu Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased overflow-x-hidden">
+  <div class="min-h-screen flex flex-col items-center justify-center px-gutter-md py-8">
+
+    <main class="w-full max-w-md flex flex-col items-center gap-5">
+      <!-- Kartu Login -->
+      <section aria-labelledby="login-heading" class="w-full bg-surface rounded-xl border border-outline-variant shadow-sm p-5 flex flex-col gap-5">
+        <div class="flex flex-col items-center gap-3 text-center">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgNTgwIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjU4MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJMb2dvIFBvbGl0ZWtuaWsgUGVydGFuaWFuIE5lZ2VyaSBMZW1iYWggQmFudWEiPjx0aXRsZT5Mb2dvIFBvbGl0ZWtuaWsgUGVydGFuaWFuIE5lZ2VyaSBMZW1iYWggQmFudWE8L3RpdGxlPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4MCAyNCkgc2NhbGUoMC43MDMxMikiPjxkZWZzPjxjbGlwUGF0aCBpZD0iYyI+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyMjAiLz48L2NsaXBQYXRoPjwvZGVmcz4KPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyNDQiIGZpbGw9IiMwRTRBMkIiLz4KPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyMjAiIGZpbGw9IiNGNkY3RTgiLz4KPGcgY2xpcC1wYXRoPSJ1cmwoI2MpIj4KPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjYyIiByPSIxMjgiIGZpbGw9IiNGNEI2M0EiLz4KPHBhdGggZD0iTTIwIDI2OEMxMDggMjUyIDE4OCAyOTIgMjU2IDM2NlY0OTBIMjBaIiBmaWxsPSIjMkU4QjQ1Ii8+CjxwYXRoIGQ9Ik00OTIgMjY4QzQwNCAyNTIgMzI0IDI5MiAyNTYgMzY2VjQ5MEg0OTJaIiBmaWxsPSIjNzhCODMzIi8+CjxwYXRoIGQ9Ik0yNTEgMzYyQzI2MiAzODggMjM2IDQwMiAyMDggNDE4QzE3NiA0MzYgMTY4IDQ1NiAxNjAgNDkwSDMzOEMzMzAgNDU2IDI5MCA0NDYgMjY4IDQzNkMyNTQgNDI5IDI1OCA0MjAgMjc0IDQxMEMzMDAgMzk0IDI5MCAzNzYgMjYxIDM2MloiIGZpbGw9IiMyMjg3QTgiLz4KPC9nPgo8cGF0aCBkPSJNMjQ4IDM2NkMyNDggMzE4IDI0NyAyNzQgMjQ4IDIzMkwyNjIgMjI0QzI2NSAyNzAgMjY0IDMxOCAyNjQgMzY2WiIgZmlsbD0iIzBFNEEyQiIvPgo8cGF0aCBkPSJNMjUyIDI4MkMxOTIgMjg4IDE0NCAyNTAgMTM2IDE4MkMyMDQgMTc0IDI1MiAyMTQgMjUyIDI4MloiIGZpbGw9IiMwRTRBMkIiLz4KPHBhdGggZD0iTTI2MCAyMzJDMjU2IDE1NCAzMDQgMTAwIDM4NiA5OEMzOTIgMTc4IDM0MCAyMzIgMjYwIDIzMloiIGZpbGw9IiMwRTRBMkIiLz48L2c+PGcgZmlsbD0iIzI0N0EzQSI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEyLjk1IDQ1Mikgc2NhbGUoMC4wMjgwMCAtMC4wMjgwMCkiIGQ9Ik03NyAwVjc0NUgzNDhRNDIzIDc0NSA0ODAuNSA3MTcuNVE1MzggNjkwIDU3MC4wIDYzNy41UTYwMiA1ODUgNjAyIDUxMlE2MDIgNDQwIDU2OS41IDM4OC4wUTUzNyAzMzYgNDgwLjAgMzA4LjBRNDIzIDI4MCAzNDggMjgwSDE5NVYwWk0xOTUgMzg1SDM1MVEzOTEgMzg1IDQyMS4wIDQwMS4wUTQ1MSA0MTcgNDY4LjAgNDQ1LjVRNDg1IDQ3NCA0ODUgNTEzUTQ4NSA1NTIgNDY4LjAgNTgwLjVRNDUxIDYwOSA0MjEuMCA2MjQuNVEzOTEgNjQwIDM1MSA2NDBIMTk1WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzMy40NCA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNNDM5IC0xMlEzNTggLTEyIDI4OC41IDE3LjBRMjE5IDQ2IDE2Ni41IDk4LjBRMTE0IDE1MCA4NC41IDIyMC4wUTU1IDI5MCA1NSAzNzNRNTUgNDU2IDg0LjUgNTI2LjVRMTE0IDU5NyAxNjYuMCA2NDguNVEyMTggNzAwIDI4OC4wIDcyOC41UTM1OCA3NTcgNDM5IDc1N1E1MjEgNzU3IDU5MC41IDcyOC41UTY2MCA3MDAgNzEyLjUgNjQ4LjBRNzY1IDU5NiA3OTQuMCA1MjYuMFE4MjMgNDU2IDgyMyAzNzNRODIzIDI5MCA3OTMuNSAyMjAuMFE3NjQgMTUwIDcxMi4wIDk4LjBRNjYwIDQ2IDU5MC4wIDE3LjBRNTIwIC0xMiA0MzkgLTEyWk00MzkgOTZRNDk3IDk2IDU0NS41IDExNy4wUTU5NCAxMzggNjMwLjAgMTc1LjVRNjY2IDIxMyA2ODYuMCAyNjMuNVE3MDYgMzE0IDcwNiAzNzNRNzA2IDQzMiA2ODYuMCA0ODIuMFE2NjYgNTMyIDYzMC4wIDU3MC4wUTU5NCA2MDggNTQ1LjUgNjI5LjBRNDk3IDY1MCA0MzkgNjUwUTM4MSA2NTAgMzMyLjUgNjI5LjBRMjg0IDYwOCAyNDguMCA1NzAuMFEyMTIgNTMyIDE5Mi41IDQ4Mi4wUTE3MyA0MzIgMTczIDM3M1ExNzMgMzE0IDE5Mi41IDI2My41UTIxMiAyMTMgMjQ4LjAgMTc1LjVRMjg0IDEzOCAzMzMuMCAxMTcuMFEzODIgOTYgNDM5IDk2WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2MC40MiA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNNzcgMFY3NDVIMTk1VjEwNUg1MTdWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzcuOTEgNDUyKSBzY2FsZSgwLjAyODAwIC0wLjAyODAwKSIgZD0iTTc3IDBWNzQ1SDE5NVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4Ny45MyA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNMjA5IDBWNjQwSDExVjc0NUg1MjFWNjQwSDMyNlYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwNS4yMiA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNNzcgMFY3NDVINTY4VjY0MEgxOTVWNDI2SDU0OFYzMjFIMTk1VjEwNUg1NjhWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMjQuNDUgNDUyKSBzY2FsZSgwLjAyODAwIC0wLjAyODAwKSIgZD0iTTc3IDBWNzQ1SDE5NVYzODlMNTAxIDc0NUg2NDhMMzg0IDQzNkw2NjAgMEg1MjFMMzAzIDM0MUwxOTUgMjE1VjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjQ1LjY0IDQ1Mikgc2NhbGUoMC4wMjgwMCAtMC4wMjgwMCkiIGQ9Ik03NyAwVjc0NUgxNzJMNTQ1IDIzMFY3NDVINjYyVjBINTY3TDE5NSA1MjFWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjguNzMgNDUyKSBzY2FsZSgwLjAyODAwIC0wLjAyODAwKSIgZD0iTTc3IDBWNzQ1SDE5NVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI3OC43NSA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNNzcgMFY3NDVIMTk1VjM4OUw1MDEgNzQ1SDY0OEwzODQgNDM2TDY2MCAwSDUyMUwzMDMgMzQxTDE5NSAyMTVWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDcuMjQgNDUyKSBzY2FsZSgwLjAyODAwIC0wLjAyODAwKSIgZD0iTTc3IDBWNzQ1SDM0OFE0MjMgNzQ1IDQ4MC41IDcxNy41UTUzOCA2OTAgNTcwLjAgNjM3LjVRNjAyIDU4NSA2MDIgNTEyUTYwMiA0NDAgNTY5LjUgMzg4LjBRNTM3IDMzNiA0ODAuMCAzMDguMFE0MjMgMjgwIDM0OCAyODBIMTk1VjBaTTE5NSAzODVIMzUxUTM5MSAzODUgNDIxLjAgNDAxLjBRNDUxIDQxNyA0NjguMCA0NDUuNVE0ODUgNDc0IDQ4NSA1MTNRNDg1IDU1MiA0NjguMCA1ODAuNVE0NTEgNjA5IDQyMS4wIDYyNC41UTM5MSA2NDAgMzUxIDY0MEgxOTVaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzI3LjcyIDQ1Mikgc2NhbGUoMC4wMjgwMCAtMC4wMjgwMCkiIGQ9Ik03NyAwVjc0NUg1NjhWNjQwSDE5NVY0MjZINTQ4VjMyMUgxOTVWMTA1SDU2OFYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM0Ni45NSA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNNzcgMFY3NDVIMzQ4UTQyMyA3NDUgNDgwLjAgNzE3LjVRNTM3IDY5MCA1NjkuNSA2MzcuNVE2MDIgNTg1IDYwMiA1MTJRNjAyIDQzNSA1NjMuNSAzODAuMFE1MjUgMzI1IDQ2MCAzMDBMNjMyIDBINDk4TDM0MCAyODBIMTk1VjBaTTE5NSAzODVIMzUwUTM5MSAzODUgNDIxLjAgNDAxLjBRNDUxIDQxNyA0NjcuNSA0NDUuNVE0ODQgNDc0IDQ4NC4wIDUxMy4wUTQ4NCA1NTIgNDY3LjUgNTgwLjVRNDUxIDYwOSA0MjEuMCA2MjQuNVEzOTEgNjQwIDM1MCA2NDBIMTk1WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM2Ny42NiA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNMjA5IDBWNjQwSDExVjc0NUg1MjFWNjQwSDMyNlYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4NC45NiA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNMTEgMCAyNzMgNzQ1SDQxOUw2ODEgMEg1NTVMNDk4IDE2N0gxOTVMMTM3IDBaTTIyOSAyNzJINDYyTDM0NiA2MTRaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDA2Ljc0IDQ1Mikgc2NhbGUoMC4wMjgwMCAtMC4wMjgwMCkiIGQ9Ik03NyAwVjc0NUgxNzJMNTQ1IDIzMFY3NDVINjYyVjBINTY3TDE5NSA1MjFWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjkuODMgNDUyKSBzY2FsZSgwLjAyODAwIC0wLjAyODAwKSIgZD0iTTc3IDBWNzQ1SDE5NVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQzOS44NCA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNMTEgMCAyNzMgNzQ1SDQxOUw2ODEgMEg1NTVMNDk4IDE2N0gxOTVMMTM3IDBaTTIyOSAyNzJINDYyTDM0NiA2MTRaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDYxLjYyIDQ1Mikgc2NhbGUoMC4wMjgwMCAtMC4wMjgwMCkiIGQ9Ik03NyAwVjc0NUgxNzJMNTQ1IDIzMFY3NDVINjYyVjBINTY3TDE5NSA1MjFWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0OTIuMDEgNDUyKSBzY2FsZSgwLjAyODAwIC0wLjAyODAwKSIgZD0iTTc3IDBWNzQ1SDE3Mkw1NDUgMjMwVjc0NUg2NjJWMEg1NjdMMTk1IDUyMVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxNS4xMCA0NTIpIHNjYWxlKDAuMDI4MDAgLTAuMDI4MDApIiBkPSJNNzcgMFY3NDVINTY4VjY0MEgxOTVWNDI2SDU0OFYzMjFIMTk1VjEwNUg1NjhWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MzQuMzMgNDUyKSBzY2FsZSgwLjAyODAwIC0wLjAyODAwKSIgZD0iTTQyNiAtMTJRMzQ3IC0xMiAyNzkuNSAxNy4wUTIxMiA0NiAxNjEuNSA5Ny41UTExMSAxNDkgODMuMCAyMTkuMFE1NSAyODkgNTUgMzczUTU1IDQ1NiA4Mi41IDUyNi41UTExMCA1OTcgMTYwLjAgNjQ4LjVRMjEwIDcwMCAyNzcuMCA3MjguNVEzNDQgNzU3IDQyNCA3NTdRNTAzIDc1NyA1NjUuNSA3MzAuMFE2MjggNzAzIDY3MS4wIDY1OS41UTcxNCA2MTYgNzMzIDU2NUw2MjggNTE0UTYwNSA1NzUgNTUyLjAgNjEyLjVRNDk5IDY1MCA0MjQgNjUwUTM1MCA2NTAgMjkzLjAgNjE1LjBRMjM2IDU4MCAyMDQuNSA1MTguMFExNzMgNDU2IDE3My4wIDM3My4wUTE3MyAyOTAgMjA1LjUgMjI3LjVRMjM4IDE2NSAyOTUuMCAxMzAuNVEzNTIgOTYgNDI2IDk2UTQ4OCA5NiA1MzkuNSAxMjEuNVE1OTEgMTQ3IDYyMi4wIDE5My41UTY1MyAyNDAgNjUzIDMwMlYzMDVINDI0VjQwNUg3NzBWMzM1UTc3MCAyNTMgNzQyLjAgMTg4LjVRNzE0IDEyNCA2NjYuMCA3OS4wUTYxOCAzNCA1NTYuMCAxMS4wUTQ5NCAtMTIgNDI2IC0xMloiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NTkuNTAgNDUyKSBzY2FsZSgwLjAyODAwIC0wLjAyODAwKSIgZD0iTTc3IDBWNzQ1SDU2OFY2NDBIMTk1VjQyNkg1NDhWMzIxSDE5NVYxMDVINTY4VjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTc4LjcyIDQ1Mikgc2NhbGUoMC4wMjgwMCAtMC4wMjgwMCkiIGQ9Ik03NyAwVjc0NUgzNDhRNDIzIDc0NSA0ODAuMCA3MTcuNVE1MzcgNjkwIDU2OS41IDYzNy41UTYwMiA1ODUgNjAyIDUxMlE2MDIgNDM1IDU2My41IDM4MC4wUTUyNSAzMjUgNDYwIDMwMEw2MzIgMEg0OThMMzQwIDI4MEgxOTVWMFpNMTk1IDM4NUgzNTBRMzkxIDM4NSA0MjEuMCA0MDEuMFE0NTEgNDE3IDQ2Ny41IDQ0NS41UTQ4NCA0NzQgNDg0LjAgNTEzLjBRNDg0IDU1MiA0NjcuNSA1ODAuNVE0NTEgNjA5IDQyMS4wIDYyNC41UTM5MSA2NDAgMzUwIDY0MEgxOTVaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTk5LjQ0IDQ1Mikgc2NhbGUoMC4wMjgwMCAtMC4wMjgwMCkiIGQ9Ik03NyAwVjc0NUgxOTVWMFoiLz48L2c+PGcgZmlsbD0iIzBFNEEyQiI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzEuMjggNTQyKSBzY2FsZSgwLjA4MjAwIC0wLjA4MjAwKSIgZD0iTTY2IDBWNzQ1SDIyMVYxMzVINTM2VjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTE1LjE0IDU0Mikgc2NhbGUoMC4wODIwMCAtMC4wODIwMCkiIGQ9Ik0zMTggLTEyUTIzMSAtMTIgMTY3LjAgMjYuNVExMDMgNjUgNjguMCAxMzAuMFEzMyAxOTUgMzMgMjc0UTMzIDM1NiA2OS41IDQyMC4wUTEwNiA0ODQgMTY4LjAgNTIxLjBRMjMwIDU1OCAzMDggNTU4UTM3MyA1NTggNDIzLjAgNTM3LjVRNDczIDUxNyA1MDcuNSA0ODAuMFE1NDIgNDQzIDU2MC4wIDM5NC41UTU3OCAzNDYgNTc4IDI4OVE1NzggMjczIDU3Ni41IDI1Ny41UTU3NSAyNDIgNTcxIDIzMUgxODlRMTkxIDIxMCAxOTkgMTkyUTIxNCAxNTcgMjQ1LjAgMTM3LjVRMjc2IDExOCAzMjAgMTE4UTM2MCAxMTggMzg4LjUgMTM0LjBRNDE3IDE1MCA0MzMgMTc4TDU1MyAxMjFRNTM3IDgxIDUwMi41IDUxLjBRNDY4IDIxIDQyMS4wIDQuNVEzNzQgLTEyIDMxOCAtMTJaTTE5MiAzNDFINDE5UTQxOCAzNTQgNDE0IDM2NlE0MDMgMzk5IDM3NS41IDQxOC41UTM0OCA0MzggMzA4IDQzOFEyNjkgNDM4IDI0MS4wIDQxOS4wUTIxMyA0MDAgMTk5IDM2M1ExOTUgMzUzIDE5MiAzNDFaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTY0LjI0IDU0Mikgc2NhbGUoMC4wODIwMCAtMC4wODIwMCkiIGQ9Ik01NSAwVjU0NkgxOTVWNDgwUTIxMCA1MTAgMjM4IDUyOFEyODQgNTU4IDM0OCA1NThRNDE2IDU1OCA0NjggNTI0UTQ5OCA1MDMgNTE0IDQ3NVE1MzYgNTA3IDU2NiA1MjZRNjE2IDU1OCA2ODMgNTU4UTc0MiA1NTggNzg3LjUgNTMyLjBRODMzIDUwNiA4NTkuMCA0NTkuNVE4ODUgNDEzIDg4NSAzNTFWMEg3MzVWMzE5UTczNSAzNTEgNzIzLjUgMzc0LjBRNzEyIDM5NyA2OTEuMCA0MTAuMFE2NzAgNDIzIDY0MCA0MjNRNjExIDQyMyA1ODkuNSA0MTAuMFE1NjggMzk3IDU1Ni41IDM3NC4wUTU0NSAzNTEgNTQ1IDMxOVYwSDM5NVYzMTlRMzk1IDM1MSAzODMuNSAzNzQuMFEzNzIgMzk3IDM1MS4wIDQxMC4wUTMzMCA0MjMgMzAwIDQyM1EyNzEgNDIzIDI0OS41IDQxMC4wUTIyOCAzOTcgMjE2LjUgMzc0LjBRMjA1IDM1MSAyMDUgMzE5VjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjM5LjQyIDU0Mikgc2NhbGUoMC4wODIwMCAtMC4wODIwMCkiIGQ9Ik0zNjEgLTEyUTMwNSAtMTIgMjU4IDlRMjIxIDI0IDE5NSA1MlYwSDU1Vjc1N0gyMDVWNTAwUTIyNiA1MjEgMjU2IDUzNlEzMDIgNTU4IDM2MiA1NThRNDQwIDU1OCA1MDMuMCA1MjAuMFE1NjYgNDgyIDYwMy4wIDQxNy41UTY0MCAzNTMgNjQwIDI3M1E2NDAgMTk0IDYwMy41IDEyOS4wUTU2NyA2NCA1MDQuMCAyNi4wUTQ0MSAtMTIgMzYxIC0xMlpNMzQzIDEyM1EzODUgMTIzIDQxNy4wIDE0Mi4wUTQ0OSAxNjEgNDY3LjAgMTk1LjBRNDg1IDIyOSA0ODUuMCAyNzMuMFE0ODUgMzE3IDQ2Ny4wIDM1MC41UTQ0OSAzODQgNDE3LjAgNDAzLjVRMzg1IDQyMyAzNDMgNDIzUTMwMyA0MjMgMjcxLjUgNDA0LjBRMjQwIDM4NSAyMjIuNSAzNTEuMFEyMDUgMzE3IDIwNS4wIDI3My4wUTIwNSAyMjkgMjIyLjUgMTk1LjBRMjQwIDE2MSAyNzEuNSAxNDIuMFEzMDMgMTIzIDM0MyAxMjNaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjkzLjYwIDU0Mikgc2NhbGUoMC4wODIwMCAtMC4wODIwMCkiIGQ9Ik0yMjQgLTEyUTE2NSAtMTIgMTIyLjAgNy4wUTc5IDI2IDU2LjAgNjEuNVEzMyA5NyAzMyAxNDZRMzMgMTkyIDU0LjAgMjI3LjVRNzUgMjYzIDExOC41IDI4Ny4wUTE2MiAzMTEgMjI3IDMyMUwzNzggMzQ1VjM2MFEzNzggMzkxIDM1My41IDQxMi4wUTMyOSA0MzMgMjg3IDQzM1EyNDcgNDMzIDIxNi41IDQxMS4wUTE4NiAzODkgMTcyIDM1M0w1MiA0MTBRNjggNDU2IDEwMy4wIDQ4OS4wUTEzOCA1MjIgMTg3LjAgNTQwLjBRMjM2IDU1OCAyOTQgNTU4UTM2MyA1NTggNDE2LjAgNTMzLjBRNDY5IDUwOCA0OTguNSA0NjMuNVE1MjggNDE5IDUyOCAzNjBWMEgzODhWNTJRMzc5IDQyIDM2OSAzNVEzNDAgMTEgMzA0LjAgLTAuNVEyNjggLTEyIDIyNCAtMTJaTTM3OCAyMzUgMjU0IDIxM1EyMjIgMjA3IDIwNS4wIDE5Mi41UTE4OCAxNzggMTg4IDE1MVExODggMTI2IDIwNy4wIDExMi4wUTIyNiA5OCAyNTQgOThRMjkxIDk4IDMxOS4wIDExNC4wUTM0NyAxMzAgMzYyLjUgMTU3LjVRMzc4IDE4NSAzNzggMjE4WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM0MC40MSA1NDIpIHNjYWxlKDAuMDgyMDAgLTAuMDgyMDApIiBkPSJNNTUgMFY3NTdIMjA1VjQ5NlEyMjIgNTIwIDI0OSA1MzVRMjkxIDU1OCAzNDggNTU4UTQxMCA1NTggNDU2LjUgNTMyLjBRNTAzIDUwNiA1MjkuMCA0NTkuNVE1NTUgNDEzIDU1NSAzNTFWMEg0MDVWMzE5UTQwNSAzNTEgMzkyLjUgMzc0LjBRMzgwIDM5NyAzNTcuNSA0MTAuMFEzMzUgNDIzIDMwNSA0MjNRMjc2IDQyMyAyNTMuMCA0MTAuMFEyMzAgMzk3IDIxNy41IDM3NC4wUTIwNSAzNTEgMjA1IDMxOVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQwMi4yOSA1NDIpIHNjYWxlKDAuMDgyMDAgLTAuMDgyMDApIiBkPSJNNjYgMFY3NDVIMzgxUTQ1OCA3NDUgNTEzLjAgNzE5LjBRNTY4IDY5MyA1OTcuMCA2NDQuNVE2MjYgNTk2IDYyNiA1MjdRNjI2IDQ3OCA1OTkgNDM0UTU4OSA0MTcgNTc0IDQwMlE1ODkgMzkyIDYwMSAzODBRNjMzIDM0OCA2NDUuMCAzMTAuNVE2NTcgMjczIDY1NyAyMzJRNjU3IDEyMiA1ODQuMCA2MS4wUTUxMSAwIDM4MSAwWk0yMjEgMTM1SDM5OVE0NDYgMTM1IDQ3NC4wIDE2Mi4wUTUwMiAxODkgNTAyIDIzMlE1MDIgMjc2IDQ3NC4wIDMwMy4wUTQ0NiAzMzAgMzk5IDMzMEgyMjFaTTIyMSA0NjVIMzkyUTQyOCA0NjUgNDQ5LjUgNDg1LjVRNDcxIDUwNiA0NzEuMCA1NDAuMFE0NzEgNTc0IDQ0OS41IDU5NC41UTQyOCA2MTUgMzkyIDYxNUgyMjFaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDU3Ljg3IDU0Mikgc2NhbGUoMC4wODIwMCAtMC4wODIwMCkiIGQ9Ik0yMjQgLTEyUTE2NSAtMTIgMTIyLjAgNy4wUTc5IDI2IDU2LjAgNjEuNVEzMyA5NyAzMyAxNDZRMzMgMTkyIDU0LjAgMjI3LjVRNzUgMjYzIDExOC41IDI4Ny4wUTE2MiAzMTEgMjI3IDMyMUwzNzggMzQ1VjM2MFEzNzggMzkxIDM1My41IDQxMi4wUTMyOSA0MzMgMjg3IDQzM1EyNDcgNDMzIDIxNi41IDQxMS4wUTE4NiAzODkgMTcyIDM1M0w1MiA0MTBRNjggNDU2IDEwMy4wIDQ4OS4wUTEzOCA1MjIgMTg3LjAgNTQwLjBRMjM2IDU1OCAyOTQgNTU4UTM2MyA1NTggNDE2LjAgNTMzLjBRNDY5IDUwOCA0OTguNSA0NjMuNVE1MjggNDE5IDUyOCAzNjBWMEgzODhWNTJRMzc5IDQyIDM2OSAzNVEzNDAgMTEgMzA0LjAgLTAuNVEyNjggLTEyIDIyNCAtMTJaTTM3OCAyMzUgMjU0IDIxM1EyMjIgMjA3IDIwNS4wIDE5Mi41UTE4OCAxNzggMTg4IDE1MVExODggMTI2IDIwNy4wIDExMi4wUTIyNiA5OCAyNTQgOThRMjkxIDk4IDMxOS4wIDExNC4wUTM0NyAxMzAgMzYyLjUgMTU3LjVRMzc4IDE4NSAzNzggMjE4WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwNC42NyA1NDIpIHNjYWxlKDAuMDgyMDAgLTAuMDgyMDApIiBkPSJNNTUgMFY1NDZIMTk1VjQ4MFEyMTQgNTE1IDI0OSA1MzVRMjkxIDU1OCAzNDggNTU4UTQxMCA1NTggNDU2LjUgNTMyLjBRNTAzIDUwNiA1MjkuMCA0NTkuNVE1NTUgNDEzIDU1NSAzNTFWMEg0MDVWMzE5UTQwNSAzNTEgMzkyLjUgMzc0LjBRMzgwIDM5NyAzNTcuNSA0MTAuMFEzMzUgNDIzIDMwNSA0MjNRMjc2IDQyMyAyNTMuMCA0MTAuMFEyMzAgMzk3IDIxNy41IDM3NC4wUTIwNSAzNTEgMjA1IDMxOVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU1Mi43OSA1NDIpIHNjYWxlKDAuMDgyMDAgLTAuMDgyMDApIiBkPSJNMjUxIC0xMlExODUgLTEyIDEzOC41IDE2LjVROTIgNDUgNjguMCA5Ni4wUTQ0IDE0NyA0NCAyMTVWNTQ2SDE5NFYyMjdRMTk0IDE5NiAyMDYuNSAxNzIuNVEyMTkgMTQ5IDI0Mi4wIDEzNi4wUTI2NSAxMjMgMjk0IDEyM1EzMjQgMTIzIDM0Ni41IDEzNi4wUTM2OSAxNDkgMzgxLjUgMTcyLjVRMzk0IDE5NiAzOTQgMjI3VjU0Nkg1NDRWMEg0MDRWNjZRMzg1IDMxIDM1MSAxMlEzMDggLTEyIDI1MSAtMTJaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjAwLjkxIDU0Mikgc2NhbGUoMC4wODIwMCAtMC4wODIwMCkiIGQ9Ik0yMjQgLTEyUTE2NSAtMTIgMTIyLjAgNy4wUTc5IDI2IDU2LjAgNjEuNVEzMyA5NyAzMyAxNDZRMzMgMTkyIDU0LjAgMjI3LjVRNzUgMjYzIDExOC41IDI4Ny4wUTE2MiAzMTEgMjI3IDMyMUwzNzggMzQ1VjM2MFEzNzggMzkxIDM1My41IDQxMi4wUTMyOSA0MzMgMjg3IDQzM1EyNDcgNDMzIDIxNi41IDQxMS4wUTE4NiAzODkgMTcyIDM1M0w1MiA0MTBRNjggNDU2IDEwMy4wIDQ4OS4wUTEzOCA1MjIgMTg3LjAgNTQwLjBRMjM2IDU1OCAyOTQgNTU4UTM2MyA1NTggNDE2LjAgNTMzLjBRNDY5IDUwOCA0OTguNSA0NjMuNVE1MjggNDE5IDUyOCAzNjBWMEgzODhWNTJRMzc5IDQyIDM2OSAzNVEzNDAgMTEgMzA0LjAgLTAuNVEyNjggLTEyIDIyNCAtMTJaTTM3OCAyMzUgMjU0IDIxM1EyMjIgMjA3IDIwNS4wIDE5Mi41UTE4OCAxNzggMTg4IDE1MVExODggMTI2IDIwNy4wIDExMi4wUTIyNiA5OCAyNTQgOThRMjkxIDk4IDMxOS4wIDExNC4wUTM0NyAxMzAgMzYyLjUgMTU3LjVRMzc4IDE4NSAzNzggMjE4WiIvPjwvZz48L3N2Zz4K" alt="Logo Politeknik Pertanian Negeri Lembah Banua" class="h-20 w-auto object-contain" data-stitch-original-src="52da0767c9276a6c===../../uploads/logo-stacked-5a418e.svg">
+          <div class="flex flex-col gap-1">
+            <h1 id="login-heading" class="font-headline text-headline-sm text-on-surface text-balance" data-design-text-token="headline-sm">
+              Login Pengelola TEFA — Politani Lembah Banua
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Masuk untuk mengelola katalog produk dan stok unit Teaching Factory.
+            </p>
+          </div>
+        </div>
+
+        <!-- Alert Galat (contoh state error) -->
+        <div role="alert" class="bg-status-soldout border border-danger/30 text-on-status-soldout rounded-lg px-3.5 py-3 flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">error</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Email atau password salah.</span>
+        </div>
+
+        <!-- Form Login -->
+        <form action="#dashboard-admin" method="post" class="flex flex-col gap-4" onsubmit="event.preventDefault();">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Email</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
+              <input id="login-email" name="email" type="email" autocomplete="email" required value="pengelola@politani-lembahbanua.ac.id" placeholder="nama@politani-lembahbanua.ac.id" class="w-full min-h-11 pl-10 pr-4 py-2.5 rounded-lg bg-surface border border-outline font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary-container">
+            </div>
+          </label>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Password</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="login-password" name="password" type="password" autocomplete="current-password" required value="••••••••••••" placeholder="Masukkan password" class="w-full min-h-11 pl-10 pr-12 py-2.5 rounded-lg bg-surface border border-outline font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary-container">
+              <button type="button" aria-label="Tampilkan atau sembunyikan password" class="absolute right-1 w-10 h-10 inline-flex items-center justify-center rounded-lg text-on-surface-variant hover:text-primary" onclick="const inp = document.getElementById(&#39;login-password&#39;); const icon = this.querySelector(&#39;span&#39;); const show = inp.type === &#39;password&#39;; inp.type = show ? &#39;text&#39; : &#39;password&#39;; icon.textContent = show ? &#39;visibility_off&#39; : &#39;visibility&#39;;">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-11 px-5 py-3 rounded-lg bg-primary text-on-primary font-label text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Masuk</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Tautan kembali -->
+      <a href="#beranda" class="inline-flex items-center gap-1.5 min-h-11 px-3 font-label text-label-lg text-primary" data-design-text-token="label-lg">
+        ← Kembali ke Portal Publik
+      </a>
+
+      <p class="font-label text-label-sm text-on-surface-variant text-center" data-design-text-token="label-sm">
+        © 2026 Politani Negeri Lembah Banua · Proyek akademik, data fiktif.
+      </p>
+    </main>
+
+  </div>
+
+
+</body></html>

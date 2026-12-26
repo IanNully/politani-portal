@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Logo Politeknik Pertanian Negeri Lembah Banua"><title>Logo Politeknik Pertanian Negeri Lembah Banua</title><defs><clipPath id="c"><circle cx="256" cy="256" r="220"/></clipPath></defs>
+<circle cx="256" cy="256" r="244" fill="#0E4A2B"/>
+<circle cx="256" cy="256" r="220" fill="#F6F7E8"/>
+<g clip-path="url(#c)">
+<circle cx="256" cy="262" r="128" fill="#F4B63A"/>
+<path d="M20 268C108 252 188 292 256 366V490H20Z" fill="#2E8B45"/>
+<path d="M492 268C404 252 324 292 256 366V490H492Z" fill="#78B833"/>
+<path d="M251 362C262 388 236 402 208 418C176 436 168 456 160 490H338C330 456 290 446 268 436C254 429 258 420 274 410C300 394 290 376 261 362Z" fill="#2287A8"/>
+</g>
+<path d="M248 366C248 318 247 274 248 232L262 224C265 270 264 318 264 366Z" fill="#0E4A2B"/>
+<path d="M252 282C192 288 144 250 136 182C204 174 252 214 252 282Z" fill="#0E4A2B"/>
+<path d="M260 232C256 154 304 100 386 98C392 178 340 232 260 232Z" fill="#0E4A2B"/></svg>

@@ -1,0 +1,86 @@
+<!-- Component: Badge (Feedback) -->
+<!-- Variant: Status -->
+<div class="flex flex-wrap items-center gap-4">
+      <div class="flex flex-col items-start gap-1">
+        <span class="font-label text-label-sm text-on-surface-variant">Tersedia</span>
+        <!-- COMPONENT: badge-available -->
+        <span
+          data-component-id="badge-available"
+          data-component-type="badge"
+          data-component-variant="success"
+          role="status"
+          class="inline-flex items-center px-3 py-1 rounded-full bg-status-available text-on-status-available font-label text-label-sm"
+        >
+          <span data-design-text-token="label-sm">Tersedia</span>
+        </span>
+      </div>
+
+      <div class="flex flex-col items-start gap-1">
+        <span class="font-label text-label-sm text-on-surface-variant">Habis</span>
+        <!-- COMPONENT: badge-soldout -->
+        <span
+          data-component-id="badge-soldout"
+          data-component-type="badge"
+          data-component-variant="error"
+          role="status"
+          class="inline-flex items-center px-3 py-1 rounded-full bg-status-soldout text-on-status-soldout font-label text-label-sm"
+        >
+          <span data-design-text-token="label-sm">Habis</span>
+        </span>
+      </div>
+
+      <div class="flex flex-col items-start gap-1">
+        <span class="font-label text-label-sm text-on-surface-variant">Draft</span>
+        <!-- COMPONENT: badge-draft -->
+        <span
+          data-component-id="badge-draft"
+          data-component-type="badge"
+          data-component-variant="status"
+          role="status"
+          class="inline-flex items-center px-3 py-1 rounded-full bg-status-draft text-on-status-draft font-label text-label-sm"
+        >
+          <span data-design-text-token="label-sm">Draft</span>
+        </span>
+      </div>
+
+      <div class="flex flex-col items-start gap-1">
+        <span class="font-label text-label-sm text-on-surface-variant">Unggulan</span>
+        <!-- COMPONENT: badge-featured -->
+        <span
+          data-component-id="badge-featured"
+          data-component-type="badge"
+          data-component-variant="warning"
+          role="status"
+          class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm"
+        >
+          <span class="material-symbols-outlined text-label-sm" aria-hidden="true">star</span>
+          <span data-design-text-token="label-sm">Unggulan</span>
+        </span>
+      </div>
+    </div>
+
+<!-- Variant: Numeric &amp; Dot -->
+<div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: badge-numeric -->
+      <span
+        data-component-id="badge-numeric"
+        data-component-type="badge"
+        data-component-variant="numeric"
+        role="status"
+        class="inline-flex items-center justify-center min-w-6 h-6 px-2 rounded-full bg-primary text-on-primary font-label text-label-sm tabular-nums"
+      >
+        <span data-design-text-token="label-sm">3</span>
+      </span>
+
+      <!-- COMPONENT: badge-dot -->
+      <span
+        data-component-id="badge-dot"
+        data-component-type="badge"
+        data-component-variant="dot"
+        role="status"
+        aria-label="Aktivitas baru"
+        class="inline-block w-2.5 h-2.5 rounded-full bg-accent"
+      >
+      </span>
+    </div>
+

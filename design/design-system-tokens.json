@@ -1,0 +1,291 @@
+{
+    "type":  [
+                 {
+                     "weight":  400,
+                     "family":  "Plus Jakarta Sans",
+                     "letterSpacing":  "0px",
+                     "lineHeight":  "26px",
+                     "id":  "body-lg",
+                     "size":  "16px",
+                     "name":  "Body LG"
+                 },
+                 {
+                     "lineHeight":  "22px",
+                     "family":  "Plus Jakarta Sans",
+                     "letterSpacing":  "0px",
+                     "weight":  400,
+                     "size":  "14px",
+                     "name":  "Body MD",
+                     "id":  "body-md"
+                 },
+                 {
+                     "family":  "Ubuntu",
+                     "weight":  700,
+                     "name":  "Display LG",
+                     "size":  "44px",
+                     "id":  "display-lg",
+                     "letterSpacing":  "-0.5px",
+                     "lineHeight":  "52px"
+                 },
+                 {
+                     "id":  "headline-lg",
+                     "letterSpacing":  "-0.25px",
+                     "name":  "Headline LG",
+                     "size":  "32px",
+                     "weight":  700,
+                     "lineHeight":  "40px",
+                     "family":  "Ubuntu"
+                 },
+                 {
+                     "letterSpacing":  "-0.1px",
+                     "lineHeight":  "32px",
+                     "size":  "24px",
+                     "family":  "Ubuntu",
+                     "id":  "headline-md",
+                     "name":  "Headline MD",
+                     "weight":  700
+                 },
+                 {
+                     "letterSpacing":  "0px",
+                     "id":  "headline-sm",
+                     "family":  "Ubuntu",
+                     "lineHeight":  "28px",
+                     "name":  "Headline SM",
+                     "weight":  600,
+                     "size":  "20px"
+                 },
+                 {
+                     "letterSpacing":  "0.1px",
+                     "name":  "Label LG",
+                     "id":  "label-lg",
+                     "family":  "Plus Jakarta Sans",
+                     "lineHeight":  "20px",
+                     "weight":  600,
+                     "size":  "14px"
+                 },
+                 {
+                     "weight":  600,
+                     "letterSpacing":  "0.2px",
+                     "id":  "label-sm",
+                     "size":  "12px",
+                     "family":  "Plus Jakarta Sans",
+                     "lineHeight":  "16px",
+                     "name":  "Label SM"
+                 },
+                 {
+                     "size":  "14px",
+                     "weight":  500,
+                     "id":  "mono-md",
+                     "letterSpacing":  "0px",
+                     "lineHeight":  "20px",
+                     "name":  "Mono MD",
+                     "family":  "Ubuntu Sans Mono"
+                 },
+                 {
+                     "id":  "title-md",
+                     "weight":  600,
+                     "letterSpacing":  "0px",
+                     "name":  "Title MD",
+                     "size":  "18px",
+                     "lineHeight":  "26px",
+                     "family":  "Plus Jakarta Sans"
+                 }
+             ],
+    "spacing":  [
+                    {
+                        "id":  "gutter-lg",
+                        "name":  "gutter-lg",
+                        "value":  "24px"
+                    },
+                    {
+                        "value":  "16px",
+                        "name":  "gutter-md",
+                        "id":  "gutter-md"
+                    },
+                    {
+                        "name":  "gutter-sm",
+                        "value":  "8px",
+                        "id":  "gutter-sm"
+                    },
+                    {
+                        "id":  "gutter-xl",
+                        "value":  "32px",
+                        "name":  "gutter-xl"
+                    },
+                    {
+                        "value":  "4px",
+                        "name":  "gutter-xs",
+                        "id":  "gutter-xs"
+                    },
+                    {
+                        "id":  "page-margin",
+                        "value":  "24px",
+                        "name":  "page-margin"
+                    },
+                    {
+                        "value":  "56px",
+                        "id":  "section",
+                        "name":  "section"
+                    }
+                ],
+    "surface":  {
+                    "light":  {
+                                  "background":  "#FFFFFF",
+                                  "foreground":  "#111827",
+                                  "outline":  "#DDE4DE",
+                                  "onSurface":  "#4B5563",
+                                  "surface":  "#EBF3EC"
+                              },
+                    "dark":  {
+                                 "outline":  "#DDE4DE",
+                                 "surface":  "#EBF3EC",
+                                 "background":  "#FFFFFF",
+                                 "onSurface":  "#4B5563",
+                                 "foreground":  "#111827"
+                             }
+                },
+    "colors":  [
+                   {
+                       "id":  "accent",
+                       "value":  "#D97706",
+                       "name":  "Accent",
+                       "foreground":  "#111827",
+                       "role":  "accent"
+                   },
+                   {
+                       "foreground":  "#2F1500",
+                       "id":  "accent-container",
+                       "value":  "#FFEDE3",
+                       "role":  "accent-container",
+                       "name":  "Accent Container"
+                   },
+                   {
+                       "id":  "background",
+                       "value":  "#F8FAF8",
+                       "foreground":  "#111827",
+                       "role":  "background",
+                       "name":  "Background"
+                   },
+                   {
+                       "foreground":  "#FFFFFF",
+                       "name":  "Danger",
+                       "role":  "danger",
+                       "value":  "#DC2626",
+                       "id":  "danger"
+                   },
+                   {
+                       "role":  "outline",
+                       "value":  "#8B938D",
+                       "id":  "outline",
+                       "name":  "Outline"
+                   },
+                   {
+                       "value":  "#DDE4DE",
+                       "id":  "outline-variant",
+                       "role":  "outline-variant",
+                       "name":  "Outline Variant"
+                   },
+                   {
+                       "role":  "primary",
+                       "foreground":  "#FFFFFF",
+                       "value":  "#1B4332",
+                       "name":  "Primary",
+                       "id":  "primary"
+                   },
+                   {
+                       "foreground":  "#002114",
+                       "role":  "primary-container",
+                       "value":  "#CFFBE2",
+                       "id":  "primary-container",
+                       "name":  "Primary Container"
+                   },
+                   {
+                       "name":  "Secondary",
+                       "id":  "secondary",
+                       "value":  "#2D6A4F",
+                       "foreground":  "#FFFFFF",
+                       "role":  "secondary"
+                   },
+                   {
+                       "value":  "#B1F0CE",
+                       "name":  "Secondary Container",
+                       "id":  "secondary-container",
+                       "role":  "secondary-container",
+                       "foreground":  "#002114"
+                   },
+                   {
+                       "role":  "status-available",
+                       "id":  "status-available",
+                       "value":  "#DCFCE7",
+                       "foreground":  "#166534",
+                       "name":  "Status Available"
+                   },
+                   {
+                       "value":  "#F3F4F6",
+                       "foreground":  "#374151",
+                       "name":  "Status Draft",
+                       "id":  "status-draft",
+                       "role":  "status-draft"
+                   },
+                   {
+                       "name":  "Status Soldout",
+                       "id":  "status-soldout",
+                       "value":  "#FEE2E2",
+                       "foreground":  "#991B1B",
+                       "role":  "status-soldout"
+                   },
+                   {
+                       "name":  "Surface",
+                       "id":  "surface",
+                       "value":  "#FFFFFF",
+                       "foreground":  "#111827",
+                       "role":  "surface"
+                   },
+                   {
+                       "foreground":  "#4B5563",
+                       "id":  "surface-variant",
+                       "role":  "surface-variant",
+                       "value":  "#EBF3EC",
+                       "name":  "Surface Variant"
+                   },
+                   {
+                       "role":  "whatsapp",
+                       "foreground":  "#FFFFFF",
+                       "value":  "#15803D",
+                       "name":  "Whatsapp",
+                       "id":  "whatsapp"
+                   }
+               ],
+    "radius":  [
+                   {
+                       "name":  "DEFAULT",
+                       "id":  "DEFAULT",
+                       "value":  "8px"
+                   },
+                   {
+                       "value":  "9999px",
+                       "name":  "full",
+                       "id":  "full"
+                   },
+                   {
+                       "id":  "lg",
+                       "value":  "12px",
+                       "name":  "lg"
+                   },
+                   {
+                       "id":  "md",
+                       "value":  "10px",
+                       "name":  "md"
+                   },
+                   {
+                       "id":  "sm",
+                       "value":  "4px",
+                       "name":  "sm"
+                   },
+                   {
+                       "value":  "16px",
+                       "name":  "xl",
+                       "id":  "xl"
+                   }
+               ]
+}

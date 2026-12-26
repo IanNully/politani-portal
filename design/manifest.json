@@ -1,0 +1,137 @@
+{
+    "projectId":  "projects/8732611036317933697",
+    "title":  "Politani Lembah Benua",
+    "designSystem":  "Politani Lembah Banua — Design System",
+    "exportedAt":  "2026-12-26T16:12:43.8844238+08:00",
+    "screenCount":  16,
+    "screens":  [
+                    {
+                        "id":  "node_4891017130803291304",
+                        "title":  "Beranda Publik (Desktop 1366px)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  4733,
+                        "path":  "screens/beranda-publik-desktop.html"
+                    },
+                    {
+                        "id":  "node_3139746290951705476",
+                        "title":  "Beranda Publik (Mobile 360px)",
+                        "deviceType":  "MOBILE",
+                        "width":  390,
+                        "height":  9181,
+                        "path":  "screens/beranda-publik-mobile.html"
+                    },
+                    {
+                        "id":  "node_12355832759822232040",
+                        "title":  "Katalog Produk TEFA (Desktop 1366px)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  2628,
+                        "path":  "screens/katalog-produk-tefa-desktop.html"
+                    },
+                    {
+                        "id":  "node_16320071222342750994",
+                        "title":  "Katalog Produk TEFA (Mobile 360px)",
+                        "deviceType":  "MOBILE",
+                        "width":  390,
+                        "height":  2803,
+                        "path":  "screens/katalog-produk-tefa-mobile.html"
+                    },
+                    {
+                        "id":  "node_3520349529703547930",
+                        "title":  "Detail Produk TEFA (Desktop 1366px)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  2068,
+                        "path":  "screens/detail-produk-tefa-desktop.html"
+                    },
+                    {
+                        "id":  "node_15525213018332773182",
+                        "title":  "Detail Produk TEFA (Mobile 360px)",
+                        "deviceType":  "MOBILE",
+                        "width":  390,
+                        "height":  2522,
+                        "path":  "screens/detail-produk-tefa-mobile.html"
+                    },
+                    {
+                        "id":  "node_4532557285924200472",
+                        "title":  "Login Admin TEFA (Desktop 1366px)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  1024,
+                        "path":  "screens/login-admin-tefa-desktop.html"
+                    },
+                    {
+                        "id":  "node_17620096493456829834",
+                        "title":  "Login Admin TEFA (Mobile 360px)",
+                        "deviceType":  "MOBILE",
+                        "width":  390,
+                        "height":  884,
+                        "path":  "screens/login-admin-tefa-mobile.html"
+                    },
+                    {
+                        "id":  "node_15622259301954901174",
+                        "title":  "Dashboard Admin (Desktop 1366px)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  1024,
+                        "path":  "screens/dashboard-admin-desktop.html"
+                    },
+                    {
+                        "id":  "node_15622259301954900206",
+                        "title":  "Dashboard Admin (Mobile 360px)",
+                        "deviceType":  "MOBILE",
+                        "width":  390,
+                        "height":  1090,
+                        "path":  "screens/dashboard-admin-mobile.html"
+                    },
+                    {
+                        "id":  "node_17932211158696665333",
+                        "title":  "Daftar Produk Admin (Desktop 1366px)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  1024,
+                        "path":  "screens/daftar-produk-admin-desktop.html"
+                    },
+                    {
+                        "id":  "node_8668387545292074",
+                        "title":  "Daftar Produk Admin (Mobile 360px)",
+                        "deviceType":  "MOBILE",
+                        "width":  390,
+                        "height":  1720,
+                        "path":  "screens/daftar-produk-admin-mobile.html"
+                    },
+                    {
+                        "id":  "node_7651756070124634751",
+                        "title":  "Form Tambah Produk Admin (Desktop 1366px)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  1319,
+                        "path":  "screens/form-tambah-produk-admin-desktop.html"
+                    },
+                    {
+                        "id":  "node_8914121453814397339",
+                        "title":  "Form Tambah Produk Admin (Mobile 360px)",
+                        "deviceType":  "MOBILE",
+                        "width":  390,
+                        "height":  1532,
+                        "path":  "screens/form-tambah-produk-admin-mobile.html"
+                    },
+                    {
+                        "id":  "node_390004795577175207",
+                        "title":  "Modal Konfirmasi Hapus (Desktop 1366px)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  1024,
+                        "path":  "screens/modal-konfirmasi-hapus-desktop.html"
+                    },
+                    {
+                        "id":  "node_4770597192423280340",
+                        "title":  "Modal Konfirmasi Hapus (Mobile 360px)",
+                        "deviceType":  "MOBILE",
+                        "width":  390,
+                        "height":  884,
+                        "path":  "screens/modal-konfirmasi-hapus-mobile.html"
+                    }
+                ]
+}
