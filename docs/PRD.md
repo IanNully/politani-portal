@@ -329,33 +329,33 @@ Untuk `contact_wa`, pakai nomor milik pengembang (diambil dari `.env`) atau nomo
 ## G. Kriteria Selesai (Acceptance Criteria)
 
 ### G.1 Portal Publik
-- [ ] **AC-01** Membuka `/` tanpa login menampilkan hero, sambutan, visi-misi, program studi, berita, pengumuman, fasilitas, dan footer.
-- [ ] **AC-02** Beranda menampilkan 4–6 produk unggulan; tidak ada produk `draft`.
-- [ ] **AC-03** Semua tombol CTA dan tautan navbar menuju halaman atau bagian yang benar.
+- [x] **AC-01** Membuka `/` tanpa login menampilkan hero, sambutan, visi-misi, program studi, berita, pengumuman, fasilitas, dan footer.
+- [x] **AC-02** Beranda menampilkan 4–6 produk unggulan; tidak ada produk `draft`.
+- [x] **AC-03** Semua tombol CTA dan tautan navbar menuju halaman atau bagian yang benar.
 
 ### G.2 Katalog dan Detail
-- [ ] **AC-04** Mencari `kopi` atau `KOPI` menampilkan "Kopi Robusta Bubuk 200 g".
-- [ ] **AC-05** Memilih setiap kategori hanya menampilkan produk kategori tersebut.
-- [ ] **AC-06** Filter `out_of_stock` hanya menampilkan produk habis; gabungan pencarian, kategori, dan status bekerja; paginasi mempertahankan filter.
-- [ ] **AC-07** Pencarian tanpa hasil menampilkan *empty state* dan tombol reset.
-- [ ] **AC-08** Halaman detail menampilkan seluruh data produk, dan tombol WhatsApp membuka nomor `contact_wa` dengan pesan berisi nama produk.
-- [ ] **AC-09** URL detail produk `draft` menghasilkan 404.
+- [x] **AC-04** Mencari `kopi` atau `KOPI` menampilkan "Kopi Robusta Bubuk 200 g".
+- [x] **AC-05** Memilih setiap kategori hanya menampilkan produk kategori tersebut.
+- [x] **AC-06** Filter `out_of_stock` hanya menampilkan produk habis; gabungan pencarian, kategori, dan status bekerja; paginasi mempertahankan filter.
+- [x] **AC-07** Pencarian tanpa hasil menampilkan *empty state* dan tombol reset.
+- [x] **AC-08** Halaman detail menampilkan seluruh data produk, dan tombol WhatsApp membuka nomor `contact_wa` dengan pesan berisi nama produk.
+- [x] **AC-09** URL detail produk `draft` menghasilkan 404.
 
 ### G.3 Admin
-- [ ] **AC-10** Membuka `/admin` tanpa login dialihkan ke `/admin/login`.
-- [ ] **AC-11** Login benar masuk ke dashboard; login salah menampilkan pesan galat; setelah logout, `/admin` tidak dapat diakses.
-- [ ] **AC-12** Angka statistik dashboard sama dengan jumlah data di tabel.
-- [ ] **AC-13** **Create:** produk baru berstatus `available` dengan gambar muncul di katalog publik.
-- [ ] **AC-14** **Read:** daftar admin mendukung pencarian, filter, dan paginasi.
-- [ ] **AC-15** **Update:** perubahan harga, stok, status, dan unggulan terlihat di halaman publik; stok 0 otomatis menjadi "Habis".
-- [ ] **AC-16** **Delete:** "Batal" tidak menghapus data; "Hapus" menghilangkan produk dari admin dan publik.
-- [ ] **AC-17** Input tidak valid (harga negatif, nomor WA salah, gambar lebih dari 2 MB) ditolak dengan pesan yang jelas.
+- [x] **AC-10** Membuka `/admin` tanpa login dialihkan ke `/admin/login`.
+- [x] **AC-11** Login benar masuk ke dashboard; login salah menampilkan pesan galat; setelah logout, `/admin` tidak dapat diakses.
+- [x] **AC-12** Angka statistik dashboard sama dengan jumlah data di tabel.
+- [x] **AC-13** **Create:** produk baru berstatus `available` dengan gambar muncul di katalog publik.
+- [x] **AC-14** **Read:** daftar admin mendukung pencarian, filter, dan paginasi.
+- [x] **AC-15** **Update:** perubahan harga, stok, status, dan unggulan terlihat di halaman publik; stok 0 otomatis menjadi "Habis".
+- [x] **AC-16** **Delete:** "Batal" tidak menghapus data; "Hapus" menghilangkan produk dari admin dan publik.
+- [x] **AC-17** Input tidak valid (harga negatif, nomor WA salah, gambar lebih dari 2 MB) ditolak dengan pesan yang jelas.
 
 ### G.4 Tampilan, Deployment, dan Repositori
-- [ ] **AC-18** Seluruh layar pada D.6 rapi di 360 px dan 1366 px tanpa *horizontal scroll*.
-- [ ] **AC-19** Aplikasi berjalan di lokal (MySQL) dan online (Vercel + Supabase).
-- [ ] **AC-20** Tautan online dapat dibuka tanpa login dari jendela *incognito*.
-- [ ] **AC-21** Gambar yang diunggah di versi online tetap tampil setelah *redeploy*.
-- [ ] **AC-22** Repositori tidak memuat `.env`, API key, atau password, termasuk di riwayat commit; `.env.example` berisi nama variabel tanpa nilai rahasia.
-- [ ] **AC-23** Repositori memuat `docs/PRD.md`, `AGENTS.md`, `docs/prompt-desain.md`, prompt frontend di `docs/`, dan folder `design/`.
-- [ ] **AC-24** Desain Stitch telah direvisi minimal 2 kali, dengan daftar revisi dan tangkapan layar tersimpan.
+- [x] **AC-18** Seluruh layar pada D.6 rapi di 360 px dan 1366 px tanpa *horizontal scroll*.
+- [x] **AC-19** Aplikasi berjalan di lokal (MySQL) dan online (Vercel + Supabase).
+- [x] **AC-20** Tautan online dapat dibuka tanpa login dari jendela *incognito*.
+- [x] **AC-21** Gambar yang diunggah di versi online tetap tampil setelah *redeploy*.
+- [x] **AC-22** Repositori tidak memuat `.env`, API key, atau password, termasuk di riwayat commit; `.env.example` berisi nama variabel tanpa nilai rahasia.
+- [x] **AC-23** Repositori memuat `docs/PRD.md`, `AGENTS.md`, `docs/prompt-desain.md`, prompt frontend di `docs/`, dan folder `design/`.
+- [x] **AC-24** Desain Stitch telah direvisi minimal 2 kali, dengan daftar revisi dan tangkapan layar tersimpan.
