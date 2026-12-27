@@ -42,4 +42,31 @@ class ProductController extends Controller
             'adaFilter' => $kataKunci !== '' || $kategoriValid !== '' || $statusValid !== '',
         ]);
     }
+
+    /**
+     * Menampilkan detail produk TEFA. Produk draft wajib mengembalikan 404.
+     */
+    public function show(Product $product): View
+    {
+        if ($product->status === ProductStatus::Draft) {
+            abort(404);
+        }
+
+        $hargaFormat = number_format($product->harga, 0, ',', '.');
+        $sedangHabis = $product->status === ProductStatus::OutOfStock;
+
+        // Format pesan otomatis WhatsApp sesuai status ketersediaan produk (PRD §C.2.3).
+        $pesanWa = $sedangHabis
+            ? "Halo {$product->nama_unit}, apakah {$product->nama} (Rp{$hargaFormat}/{$product->satuan}) akan segera tersedia kembali?"
+            : "Halo {$product->nama_unit}, saya ingin memesan {$product->nama} (Rp{$hargaFormat}/{$product->satuan}). Apakah masih tersedia?";
+
+        $urlWa = 'https://wa.me/'.$product->kontak_wa.'?text='.rawurlencode($pesanWa);
+
+        return view('products.show', [
+            'produk' => $product,
+            'hargaFormat' => $hargaFormat,
+            'sedangHabis' => $sedangHabis,
+            'urlWa' => $urlWa,
+        ]);
+    }
 }
