@@ -22,8 +22,8 @@ Roadmap ini disusun dari `docs/PRD.md`, `docs/AGENTS.md`, dan `design/DESIGN.md`
 | 4 Auth Admin | **Selesai**, di `main`, tag `v0.4-auth-admin` | `Admin\AuthController`, `throttle:5,1`, pesan galat generik, middleware `admin` (403), layout admin responsif, `/admin/login` |
 | 5 Dashboard & CRUD Produk | **Selesai**, di `main`, tag `v0.5-crud-produk` | `Admin\DashboardController` (4 kartu statistik), `Admin\ProductController` (index 10/halaman tabel→kartu, create/edit/destroy), `StoreProductRequest` (WA normalisasi, `min:0`, `max:2048`), pratinjau & modal hapus Alpine.js |
 | 6 QA Responsif & Aksesibilitas | **Selesai**, di `main`, tag `v0.6-qa-responsif` | Audit browser 7 halaman publik (360/1366 px) tanpa *horizontal scroll*, `lang/id/pagination.php`, `errors/404.blade.php`, cek riwayat `.env` bersih |
-| 7 Deploy Vercel + Supabase | **Berikutnya** | Belum dimulai; lihat panduan serah terima di `docs/HANDOFF.md` |
-| 8 Dokumen & Demo | Belum dimulai | README, revisi desain, bahan demo |
+| 7 Deploy Vercel + Supabase | **Selesai**, di `main`, tag `v0.7-deploy-vercel` | Vercel (`vercel-php@0.9.0`, PHP 8.5, Node 22.x, `fluid: false`, SSO off) + Supabase PostgreSQL Session Pooler (5432, RLS aktif di 10 tabel `public`) + Storage S3 bucket publik `produk`; AC-19–AC-22 lulus |
+| 8 Dokumen & Demo | **Berikutnya** | README, revisi desain, bahan demo |
 | 9 Berita (P2) | Opsional | Dikerjakan hanya setelah Tahap 7 & 8 selesai |
 
 Ringkasan leaf Tahap 1 (selesai):
