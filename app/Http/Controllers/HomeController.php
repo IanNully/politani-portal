@@ -16,6 +16,8 @@ class HomeController extends Controller
             'hero' => config('portal.hero'),
             'sambutan' => config('portal.sambutan'),
             'visiMisi' => config('portal.visi_misi'),
+            'programStudi' => config('portal.program_studi'),
+            'fasilitas' => config('portal.fasilitas'),
         ]);
     }
 }

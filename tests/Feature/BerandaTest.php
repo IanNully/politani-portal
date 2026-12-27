@@ -18,4 +18,20 @@ class BerandaTest extends TestCase
         $response->assertSee(config('portal.visi_misi.misi.0'));
         $response->assertSee(config('portal.visi_misi.tujuan.0'));
     }
+
+    public function test_beranda_menampilkan_seluruh_program_studi_dan_fasilitas(): void
+    {
+        $response = $this->get(route('home'));
+
+        $response->assertOk();
+
+        foreach (config('portal.program_studi') as $prodi) {
+            $response->assertSee($prodi['nama']);
+            $response->assertSee($prodi['jenjang']);
+        }
+
+        foreach (config('portal.fasilitas') as $fasilitas) {
+            $response->assertSee($fasilitas['nama']);
+        }
+    }
 }
