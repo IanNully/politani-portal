@@ -2,10 +2,14 @@
 
 namespace Tests\Feature;
 
+use App\Models\Product;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 class BerandaTest extends TestCase
 {
+    use RefreshDatabase;
+
     public function test_beranda_menampilkan_hero_sambutan_dan_visi_misi(): void
     {
         $response = $this->get(route('home'));
@@ -33,5 +37,28 @@ class BerandaTest extends TestCase
         foreach (config('portal.fasilitas') as $fasilitas) {
             $response->assertSee($fasilitas['nama']);
         }
+    }
+
+    public function test_beranda_menampilkan_produk_unggulan_maks_enam_dan_tanpa_draft(): void
+    {
+        Product::factory()->count(7)->unggulan()->create();
+        $habis = Product::factory()->unggulan()->habis()->create([
+            'nama' => 'Produk Unggulan Habis',
+            'diperbarui_pada' => now()->addMinute(),
+        ]);
+        $draft = Product::factory()->unggulan()->draft()->create([
+            'nama' => 'Produk Draft Rahasia',
+            'diperbarui_pada' => now()->addMinutes(5),
+        ]);
+
+        $response = $this->get(route('home'));
+
+        $response->assertOk();
+        $response->assertSee($habis->nama);
+        $response->assertSee('Habis');
+        $response->assertDontSee($draft->nama);
+        $response->assertViewHas('produkUnggulan', function ($produkUnggulan): bool {
+            return $produkUnggulan->count() === 6;
+        });
     }
 }
