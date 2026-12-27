@@ -24,7 +24,7 @@ Roadmap ini disusun dari `docs/PRD.md`, `docs/AGENTS.md`, dan `design/DESIGN.md`
 | 6 QA Responsif & Aksesibilitas | **Selesai**, di `main`, tag `v0.6-qa-responsif` | Audit browser 7 halaman publik (360/1366 px) tanpa *horizontal scroll*, `lang/id/pagination.php`, `errors/404.blade.php`, cek riwayat `.env` bersih |
 | 7 Deploy Vercel + Supabase | **Selesai**, di `main`, tag `v0.7-deploy-vercel` | Vercel (`vercel-php@0.9.0`, PHP 8.5, Node 22.x, `fluid: false`, SSO off) + Supabase PostgreSQL Session Pooler (5432, RLS aktif di 10 tabel `public`) + Storage S3 bucket publik `produk`; AC-19–AC-22 lulus |
 | 8 Dokumen & Demo | **Selesai**, di `main`, tag `v0.8-dokumen-demo` | `README.md`, `docs/revisi-desain.md` + 6 tangkapan layar (`design/screenshots/`), `docs/prompt-frontend.md`, `docs/bahan-demo.md`, PRD AC-01–AC-24 tercentang |
-| 9 Berita (P2) | Opsional | Dikerjakan hanya setelah Tahap 7 & 8 selesai |
+| 9 Berita (P2) | **Selesai**, di `main`, tag `v0.9-berita-p2` | `PostController` (`/berita`, `/berita/{slug}`), `Admin\PostController` (CRUD `posts` + `StorePostRequest` + tabel→kartu mobile + modal hapus Alpine.js), seeder berita fiktif kelulusan D3 & PMB |
 
 Ringkasan leaf Tahap 1 (selesai):
 

@@ -62,6 +62,11 @@
                 <span>Kelola Produk</span>
             </x-button>
 
+            <x-button variant="secondary" :href="route('admin.posts.index')">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">newspaper</span>
+                <span>Kelola Berita</span>
+            </x-button>
+
             <x-button variant="secondary" :href="route('home')" target="_blank" rel="noopener noreferrer">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">open_in_new</span>
                 <span>Lihat Portal</span>

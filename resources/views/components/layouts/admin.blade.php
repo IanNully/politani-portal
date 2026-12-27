@@ -40,6 +40,9 @@
                 <a href="{{ url('/admin/products') }}" class="min-h-11 px-3 inline-flex items-center rounded-lg font-label text-label-lg hover:bg-secondary {{ request()->is('admin/products*') ? 'bg-secondary' : '' }}">
                     Produk TEFA
                 </a>
+                <a href="{{ route('admin.posts.index') }}" class="min-h-11 px-3 inline-flex items-center rounded-lg font-label text-label-lg hover:bg-secondary {{ request()->is('admin/posts*') ? 'bg-secondary' : '' }}">
+                    Berita &amp; Pengumuman
+                </a>
                 <a href="{{ route('home') }}" target="_blank" rel="noopener noreferrer" class="min-h-11 px-3 inline-flex items-center gap-1.5 rounded-lg font-label text-label-lg text-primary-container hover:bg-secondary">
                     <span>Lihat Portal</span>
                     <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
@@ -72,6 +75,9 @@
             </a>
             <a href="{{ url('/admin/products') }}" class="min-h-11 px-3 flex items-center rounded-lg font-label text-label-lg hover:bg-secondary {{ request()->is('admin/products*') ? 'bg-secondary' : '' }}">
                 Produk TEFA
+            </a>
+            <a href="{{ route('admin.posts.index') }}" class="min-h-11 px-3 flex items-center rounded-lg font-label text-label-lg hover:bg-secondary {{ request()->is('admin/posts*') ? 'bg-secondary' : '' }}">
+                Berita &amp; Pengumuman
             </a>
             <a href="{{ route('home') }}" target="_blank" rel="noopener noreferrer" class="min-h-11 px-3 flex items-center gap-2 rounded-lg font-label text-label-lg text-primary-container hover:bg-secondary">
                 <span>Lihat Portal</span>
