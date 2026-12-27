@@ -15,19 +15,26 @@ Roadmap ini disusun dari `docs/PRD.md`, `docs/AGENTS.md`, dan `design/DESIGN.md`
 
 | Tahap | Status | Catatan |
 |---|---|---|
-| 0 Fondasi UI | **Selesai**, sudah di `main`, tag `v0.0-fondasi-ui` | Tema Tailwind, layout, `x-button/badge/input/navbar/footer`, halaman uji `/uji-komponen` (hanya `local`) |
-| 1 Data | **Sedang berjalan** di `stage/01-data` (belum di-merge ke `main`) | Leaf 1.0, 1.1, 1.2 selesai; lanjut 1.3 |
-| 2–9 | Belum dimulai | |
+| 0 Fondasi UI | **Selesai**, di `main`, tag `v0.0-fondasi-ui` | Tema Tailwind, layout, `x-button/badge/input/navbar/footer`, `/uji-komponen` (hanya `local`) |
+| 1 Data | **Selesai**, di `main`, tag `v0.1-data` | `docs/DATABASE.md`, MySQL, 3 Enum, migration `users`/`produk`/`publikasi`, model `Product`/`Post`, factory, seeder (12 produk, 3 berita, 5 pengumuman, admin), `config/portal.php` |
+| 2 Beranda | **Selesai**, di `main`, tag `v0.2-beranda` | `HomeController`, hero, sambutan (`#profil`), visi-misi, 6 prodi, 6 produk unggulan, 3 berita + 5 pengumuman, 5 fasilitas; teruji visual 360/1366 px + `scroll-mt-20` |
+| 3 Katalog & Detail | **Selesai**, di `main`, tag `v0.3-katalog-detail` | `ProductController@index` (`/produk`, `whereLike`, filter kategori & status, paginasi 9/halaman `withQueryString()`, *empty state* + reset), `show` (`/produk/{product:slug}`, tombol WA dinamis, `draft` → 404) |
+| 4 Auth Admin | **Selesai**, di `main`, tag `v0.4-auth-admin` | `Admin\AuthController`, `throttle:5,1`, pesan galat generik, middleware `admin` (403), layout admin responsif, `/admin/login` |
+| 5 Dashboard & CRUD Produk | **Selesai**, di `main`, tag `v0.5-crud-produk` | `Admin\DashboardController` (4 kartu statistik), `Admin\ProductController` (index 10/halaman tabel→kartu, create/edit/destroy), `StoreProductRequest` (WA normalisasi, `min:0`, `max:2048`), pratinjau & modal hapus Alpine.js |
+| 6 QA Responsif & Aksesibilitas | **Selesai**, di `main`, tag `v0.6-qa-responsif` | Audit browser 7 halaman publik (360/1366 px) tanpa *horizontal scroll*, `lang/id/pagination.php`, `errors/404.blade.php`, cek riwayat `.env` bersih |
+| 7 Deploy Vercel + Supabase | **Berikutnya** | Belum dimulai; lihat panduan serah terima di `docs/HANDOFF.md` |
+| 8 Dokumen & Demo | Belum dimulai | README, revisi desain, bahan demo |
+| 9 Berita (P2) | Opsional | Dikerjakan hanya setelah Tahap 7 & 8 selesai |
 
-Leaf Tahap 1 (penomoran **diperbarui**, mengganti tabel di §5):
+Ringkasan leaf Tahap 1 (selesai):
 
 - [x] `docs/1.0-database-md` — `docs/DATABASE.md` (kamus data, relasi, aturan penamaan)
 - [x] `chore/1.1-tinggalkan-sqlite` — default MySQL, test memakai DB `politani_portal_test`, CI pakai service MySQL
 - [x] `feat/1.2-enum-migration` — 3 PHP Enum, migration `users` (PK `id_pengguna`), `produk`, `publikasi`
-- [ ] `feat/1.3-model-factory` — model `Product`, `Post`, factory, slug unik, normalisasi WA, aturan stok 0
-- [ ] `feat/1.4-seeder-config` — seeder (12 produk, 3 berita, 5 pengumuman, admin), `config/portal.php`, footer dari config
+- [x] `feat/1.3-model-factory` — model `Product`, `Post`, factory, slug unik, normalisasi WA, aturan stok 0
+- [x] `feat/1.4-seeder-config` — seeder (12 produk, 3 berita, 5 pengumuman, admin), `config/portal.php`, footer dari config
 
-Catatan perubahan rencana: aturan penamaan basis data (`produk`, `publikasi`, FK = nama PK) dan penghapusan SQLite ditambahkan; lihat `docs/DATABASE.md`. Serah terima untuk agen lanjutan ada di `docs/HANDOFF.md`.
+Catatan perubahan rencana: aturan penamaan basis data (`produk`, `publikasi`, FK = nama PK) dan penghapusan SQLite ditambahkan; lihat `docs/DATABASE.md`. Serah terima untuk agen lanjutan (Tahap 7 Deployment) ada di `docs/HANDOFF.md`.
 
 ---
 
