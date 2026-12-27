@@ -1,0 +1,10 @@
+/vendor
+/node_modules
+/tests
+/design
+/uploads
+/.env
+/.env.*
+/.phpunit.result.cache
+/storage/logs/*.log
+/storage/app/public/produk

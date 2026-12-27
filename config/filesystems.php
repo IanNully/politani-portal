@@ -13,6 +13,8 @@ return [
     |
     */
 
+    // Lokal memakai disk `public` (FILESYSTEM_DISK=public).
+    // Produksi di Vercel (filesystem read-only) memakai disk `s3` (Supabase Storage).
     'default' => env('FILESYSTEM_DISK', 'local'),
 
     /*
@@ -47,6 +49,8 @@ return [
             'report' => false,
         ],
 
+        // Disk S3-compatible untuk produksi (Supabase Storage).
+        // Gunakan AWS_USE_PATH_STYLE_ENDPOINT=true dan AWS_URL agar URL publik gambar valid.
         's3' => [
             'driver' => 's3',
             'key' => env('AWS_ACCESS_KEY_ID'),
