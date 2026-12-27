@@ -18,6 +18,7 @@ return [
     ],
 
     'hero' => [
+        'gambar' => 'images/hero-kampus.jpg',
         'badge' => 'Pendidikan Vokasi Pertanian & Teaching Factory',
         'judul' => 'Belajar di Lahan, Berkarya untuk Negeri.',
         'subjudul' => 'Mencetak tenaga vokasi pertanian unggul melalui praktik langsung di Teaching Farm dan inovasi produk unit usaha kampus (TEFA).',
@@ -32,6 +33,7 @@ return [
     ],
 
     'sambutan' => [
+        'foto' => 'images/direktur.jpg',
         'nama_direktur' => 'Dr. Ir. Hendra Kusuma, M.P.',
         'jabatan' => 'Direktur Politani Lembah Banua',
         'isi' => [
