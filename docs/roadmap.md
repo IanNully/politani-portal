@@ -11,7 +11,27 @@ Roadmap ini disusun dari `docs/PRD.md`, `docs/AGENTS.md`, dan `design/DESIGN.md`
 
 ---
 
-## 1. Status Saat Ini
+## 0. Progres Terkini (diperbarui 27 Des 2026)
+
+| Tahap | Status | Catatan |
+|---|---|---|
+| 0 Fondasi UI | **Selesai**, sudah di `main`, tag `v0.0-fondasi-ui` | Tema Tailwind, layout, `x-button/badge/input/navbar/footer`, halaman uji `/uji-komponen` (hanya `local`) |
+| 1 Data | **Sedang berjalan** di `stage/01-data` (belum di-merge ke `main`) | Leaf 1.0, 1.1, 1.2 selesai; lanjut 1.3 |
+| 2–9 | Belum dimulai | |
+
+Leaf Tahap 1 (penomoran **diperbarui**, mengganti tabel di §5):
+
+- [x] `docs/1.0-database-md` — `docs/DATABASE.md` (kamus data, relasi, aturan penamaan)
+- [x] `chore/1.1-tinggalkan-sqlite` — default MySQL, test memakai DB `politani_portal_test`, CI pakai service MySQL
+- [x] `feat/1.2-enum-migration` — 3 PHP Enum, migration `users` (PK `id_pengguna`), `produk`, `publikasi`
+- [ ] `feat/1.3-model-factory` — model `Product`, `Post`, factory, slug unik, normalisasi WA, aturan stok 0
+- [ ] `feat/1.4-seeder-config` — seeder (12 produk, 3 berita, 5 pengumuman, admin), `config/portal.php`, footer dari config
+
+Catatan perubahan rencana: aturan penamaan basis data (`produk`, `publikasi`, FK = nama PK) dan penghapusan SQLite ditambahkan; lihat `docs/DATABASE.md`. Serah terima untuk agen lanjutan ada di `docs/HANDOFF.md`.
+
+---
+
+## 1. Status Saat Ini (kondisi awal sebelum pengerjaan)
 
 | Aspek | Kondisi |
 |---|---|
@@ -143,9 +163,11 @@ git tag v0.1-data
 
 | Leaf | Isi |
 |---|---|
-| `feat/1.1-enum-migration` | PHP Enum `ProductCategory`, `ProductStatus`, `PostType`; migration `products`, `posts`, kolom `role` di `users` — kategori/status/jenis bertipe `string` (**tanpa ENUM database**) |
-| `feat/1.2-model-factory` | `Product` (scope draft/unggulan/pencarian `whereLike`, slug unik berakhiran angka & tetap saat edit, normalisasi `contact_wa` 0→62, stok 0 → `out_of_stock`), `Post`, factory |
-| `feat/1.3-seeder-config` | Seeder 12 produk, 3 berita, 5 pengumuman; admin dari `ADMIN_EMAIL`/`ADMIN_PASSWORD`; `config/portal.php` (hero, sambutan, visi-misi, 6 prodi, fasilitas, footer); perbarui `.env.example` |
+| `docs/1.0-database-md` ✅ | `docs/DATABASE.md`: kamus data, relasi, aturan penamaan Indonesia (`users` tetap bawaan Laravel dengan PK `id_pengguna`) |
+| `chore/1.1-tinggalkan-sqlite` ✅ | Default MySQL, test di DB `politani_portal_test`, CI dengan service MySQL |
+| `feat/1.2-enum-migration` ✅ | PHP Enum `ProductCategory`, `ProductStatus`, `PostType`; migration `users` (PK `id_pengguna`), `produk`, `publikasi` (FK `id_pengguna`, `nullOnDelete`) — tanpa ENUM database |
+| `feat/1.3-model-factory` | `Product` (`$table='produk'`, scope draft/unggulan/pencarian `whereLike`, slug unik berakhiran angka & tetap saat edit, normalisasi `kontak_wa` 0→62, stok 0 → `out_of_stock`), `Post` (`publikasi`), relasi ke `User`, factory |
+| `feat/1.4-seeder-config` | Seeder 12 produk, 3 berita, 5 pengumuman (`id_pengguna` = admin); admin dari `ADMIN_EMAIL`/`ADMIN_PASSWORD`; `config/portal.php` (hero, sambutan, visi-misi, 6 prodi, fasilitas, footer); footer membaca config; perbarui `.env.example` |
 
 **Verifikasi:** `php artisan migrate:fresh --seed` di MySQL berhasil; unit test slug, normalisasi WA, aturan stok.
 **Catatan demo:** mengapa tidak memakai ENUM database; cara slug unik dibuat; mengapa data institusi di `config/portal.php`.
