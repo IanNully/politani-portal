@@ -180,8 +180,10 @@ Gunakan tabel ini untuk mencatat minimal 2 kali iterasi perbaikan desain di Goog
 
 |Revisi|Tanggal|Layar yang Direvisi|Masalah yang Ditemukan|Perbaikan yang Dilakukan|Bukti Tangkapan Layar|
 |-|-|-|-|-|-|
-|Revisi 1|*(isi tanggal)*|*Logo baru*|*Logo lama kurang menarik*|*Membuat logo yang lebih menarik*|`design/revisi-1-...png`|
-|Revisi 2|*(isi tanggal)*|*Layar 2- katalog produk*|*gambar produk terlalu besar pada tampilan 360px*|*diubah menjadi tata letak horizontal  dengan foto persegi di kiri dan badge kategori, status, nama produk, serta harga bersebelahan di kanan pada layar 360px.* |`design/revisi-2-...png`|
+|Revisi 1|26 Desember 2026|Logo baru (Navbar, Footer, Login)|Logo lama kurang menarik dan belum tersedia varian latar gelap/terang|Membuat 5 varian logo vektor baru (`logo-mark`, `logo-horizontal`, `logo-horizontal-putih`, `logo-stacked`, `logo-mark-mono`) yang selaras dengan palet Politani Lembah Banua|`design/screenshots/revisi-1-logo-beranda-desktop.png`|
+|Revisi 2|26 Desember 2026|Layar 2 — Katalog Produk (`360 px`)|Gambar produk terlalu besar pada tampilan `360 px` sehingga daftar terlalu memanjang|Diubah menjadi tata letak horizontal dengan foto persegi di kiri dan badge kategori, status, nama produk, serta harga bersebelahan di kanan pada layar `360 px`|`design/screenshots/revisi-2-katalog-mobile-stitch.png`|
+
+Lihat rincian lengkap beserta bukti implementasi produksi pada `docs/revisi-desain.md`.
 
 
 
