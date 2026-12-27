@@ -198,49 +198,49 @@ class DatabaseSeeder extends Seeder
     private function seedPublikasi(User $admin): void
     {
         $daftarPublikasi = [
-            // 3 Berita
+            // 3 Berita (berita utama fiktif: kelulusan angkatan pertama D3)
+            [
+                'jenis' => PostType::News,
+                'judul' => 'Kelulusan Angkatan Pertama Program D3 Politani Lembah Banua',
+                'isi' => "Politeknik Pertanian Negeri Lembah Banua secara resmi mewisuda angkatan pertama program Diploma 3 (D3) dari Program Studi Teknologi Perbenihan, Teknologi Pengolahan Hasil Pertanian, dan Budidaya Perikanan.\n\nSeluruh lulusan telah menuntaskan proyek akhir berbasis praktik Teaching Factory (TEFA) dan siap berkarya sebagai praktisi vokasi maupun wirausaha muda di sektor pertanian berkelanjutan.",
+                'terbit_pada' => now()->subDay(),
+            ],
             [
                 'jenis' => PostType::News,
                 'judul' => 'Panen Raya Selada Hidroponik TEFA Capai 1,2 Ton per Musim',
                 'isi' => 'Unit Teaching Factory Greenhouse Hortikultura mencatat peningkatan produksi selada hidroponik hingga 1,2 ton pada musim tanam semester ini. Seluruh hasil panen diserap oleh masyarakat sekitar dan mitra ritel lokal.',
-                'terbit_pada' => now()->subDays(2),
+                'terbit_pada' => now()->subDays(4),
             ],
             [
                 'jenis' => PostType::News,
                 'judul' => 'Mahasiswa Teknologi Rekayasa Alsintan Rancang Alat Tanam Benih Presisi',
                 'isi' => 'Tim mahasiswa semester lima berhasil merancang purwarupa alat tanam benih jagung presisi yang hemat tenaga kerja. Alat ini telah melalui uji coba di lahan praktik Teaching Farm.',
-                'terbit_pada' => now()->subDays(7),
+                'terbit_pada' => now()->subDays(9),
             ],
+            // 5 Pengumuman (pengumuman utama fiktif: penerimaan mahasiswa baru)
             [
-                'jenis' => PostType::News,
-                'judul' => 'Politani Lembah Banua Perluas Kemitraan dengan 8 Kelompok Tani',
-                'isi' => 'Penandatanganan kerja sama pendampingan budidaya berkelanjutan dan pengujian tanah dilakukan bersama delapan kelompok tani binaan untuk meningkatkan produktivitas pangan daerah.',
-                'terbit_pada' => now()->subDays(14),
+                'jenis' => PostType::Announcement,
+                'judul' => 'Informasi Penerimaan Mahasiswa Baru Tahun Akademik 2027/2028',
+                'isi' => "Politeknik Pertanian Negeri Lembah Banua membuka informasi Penerimaan Mahasiswa Baru (PMB) Tahun Akademik 2027/2028 untuk 6 program studi vokasi jenjang D3 dan D4.\n\nCalon mahasiswa dapat menghubungi layanan informasi akademik kampus atau datang langsung ke Bagian Akademik untuk memperoleh brosur persyaratan, jadwal seleksi, dan informasi beasiswa pendidikan vokasi.",
+                'terbit_pada' => now()->subHours(6),
             ],
-            // 5 Pengumuman
             [
                 'jenis' => PostType::Announcement,
                 'judul' => 'Jadwal Pelayanan Pemesanan Produk TEFA Selama Libur Akhir Tahun',
                 'isi' => 'Layanan pemesanan dan pengambilan produk TEFA tetap dibuka secara terbatas pada 28–30 Desember 2026 pukul 08.00–12.00 WITA. Operasional normal kembali pada 4 Januari 2027.',
-                'terbit_pada' => now()->subDay(),
+                'terbit_pada' => now()->subDays(2),
             ],
             [
                 'jenis' => PostType::Announcement,
                 'judul' => 'Pembukaan Pendaftaran Uji Sampel Tanah Batch Januari 2027',
                 'isi' => 'Laboratorium Terpadu membuka kuota 20 sampel uji kesuburan tanah untuk gelombang Januari 2027. Pendaftaran dapat dilakukan melalui halaman produk Uji Kesuburan Tanah.',
-                'terbit_pada' => now()->subDays(4),
+                'terbit_pada' => now()->subDays(5),
             ],
             [
                 'jenis' => PostType::Announcement,
                 'judul' => 'Workshop Pembuatan Pupuk Organik Cair bagi Masyarakat Umum',
                 'isi' => 'Unit TEFA Saprotan akan menyelenggarakan pelatihan singkat pembuatan pupuk organik cair pada 16 Januari 2027 di Aula Teaching Farm.',
-                'terbit_pada' => now()->subDays(6),
-            ],
-            [
-                'jenis' => PostType::Announcement,
-                'judul' => 'Ketersediaan Stok Bibit Durian Okulasi Gelombang Dua',
-                'isi' => 'Sebanyak 60 batang bibit durian okulasi siap tanam kini tersedia di unit Pembibitan Hortikultura. Pemesanan dapat langsung dilakukan melalui WhatsApp resmi unit.',
-                'terbit_pada' => now()->subDays(9),
+                'terbit_pada' => now()->subDays(8),
             ],
             [
                 'jenis' => PostType::Announcement,
