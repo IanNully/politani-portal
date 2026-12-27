@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Models\Post;
 use App\Models\Product;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -60,5 +61,21 @@ class BerandaTest extends TestCase
         $response->assertViewHas('produkUnggulan', function ($produkUnggulan): bool {
             return $produkUnggulan->count() === 6;
         });
+    }
+
+    public function test_beranda_menampilkan_berita_dan_pengumuman_terbit(): void
+    {
+        Post::factory()->count(4)->berita()->create();
+        Post::factory()->count(6)->pengumuman()->create();
+        $belumTerbit = Post::factory()->berita()->belumTerbit()->create([
+            'judul' => 'Berita Belum Terbit Rahasia',
+        ]);
+
+        $response = $this->get(route('home'));
+
+        $response->assertOk();
+        $response->assertDontSee($belumTerbit->judul);
+        $response->assertViewHas('berita', fn ($berita): bool => $berita->count() === 3);
+        $response->assertViewHas('pengumuman', fn ($pengumuman): bool => $pengumuman->count() === 5);
     }
 }
