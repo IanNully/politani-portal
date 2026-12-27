@@ -7,7 +7,7 @@
     $ikonFasilitas = ['science', 'psychiatry', 'landscape', 'water', 'storefront'];
 @endphp
 
-<section id="fasilitas" class="bg-surface-variant/60 py-section border-t border-outline-variant">
+<section id="fasilitas" class="bg-surface-variant/60 py-section border-t border-outline-variant scroll-mt-20">
     <div class="max-w-7xl mx-auto px-4 md:px-gutter-xl flex flex-col gap-gutter-xl">
         <div class="max-w-2xl flex flex-col gap-2">
             <span class="font-label text-label-sm text-secondary uppercase tracking-wider">Sarana &amp; Prasarana</span>

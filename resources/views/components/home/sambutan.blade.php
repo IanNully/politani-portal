@@ -3,7 +3,7 @@
 --}}
 @props(['sambutan'])
 
-<section id="sambutan" class="bg-surface py-section border-b border-outline-variant">
+<section id="profil" class="bg-surface py-section border-b border-outline-variant scroll-mt-20">
     <div class="max-w-7xl mx-auto px-4 md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
         <div class="md:col-span-4 flex justify-center md:justify-start">
             <div class="w-full max-w-xs aspect-[4/5] rounded-xl bg-surface-variant border border-outline-variant flex flex-col items-center justify-center gap-3 p-6 text-center">

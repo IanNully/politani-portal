@@ -3,7 +3,7 @@
 --}}
 @props(['produkUnggulan'])
 
-<section id="produk-unggulan" class="bg-background py-section">
+<section id="produk-unggulan" class="bg-background py-section scroll-mt-20">
     <div class="max-w-7xl mx-auto px-4 md:px-gutter-xl flex flex-col gap-gutter-xl">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div class="max-w-2xl flex flex-col gap-2">
