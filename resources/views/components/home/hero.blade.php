@@ -42,7 +42,7 @@
             </div>
         </div>
 
-        <div class="lg:col-span-5">
+        <div class="hidden lg:block lg:col-span-5">
             <div class="rounded-xl border border-secondary/80 bg-primary/80 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md shadow-sm">
                 <div class="flex items-center gap-3">
                     <div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">

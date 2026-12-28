@@ -1,12 +1,12 @@
 <x-layouts.app :title="$publikasi->judul">
     <section class="bg-background py-gutter-lg md:py-section">
         <div class="max-w-4xl mx-auto px-4 md:px-gutter-xl flex flex-col gap-gutter-xl">
-            <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 font-label text-label-sm text-on-surface-variant">
-                <a href="{{ route('home') }}" class="hover:text-primary py-1">Beranda</a>
-                <span aria-hidden="true">/</span>
-                <a href="{{ route('posts.index') }}" class="hover:text-primary py-1">Berita &amp; Pengumuman</a>
-                <span aria-hidden="true">/</span>
-                <span class="text-on-surface line-clamp-1">{{ $publikasi->judul }}</span>
+            <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-1 font-label text-label-sm text-on-surface-variant">
+                <a href="{{ route('home') }}" class="inline-flex items-center min-h-11 px-1.5 hover:text-primary focus-visible:outline-2 focus-visible:outline-primary rounded">Beranda</a>
+                <span aria-hidden="true" class="px-0.5">/</span>
+                <a href="{{ route('posts.index') }}" class="inline-flex items-center min-h-11 px-1.5 hover:text-primary focus-visible:outline-2 focus-visible:outline-primary rounded">Berita &amp; Pengumuman</a>
+                <span aria-hidden="true" class="px-0.5">/</span>
+                <span class="px-1.5 text-on-surface line-clamp-1">{{ $publikasi->judul }}</span>
             </nav>
 
             <article class="rounded-xl bg-surface border border-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">

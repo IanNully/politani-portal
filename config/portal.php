@@ -20,8 +20,8 @@ return [
     'hero' => [
         'gambar' => 'images/hero-kampus.jpg',
         'badge' => 'Pendidikan Vokasi Pertanian & Teaching Factory',
-        'judul' => 'Belajar di Lahan, Berkarya untuk Negeri.',
-        'subjudul' => 'Mencetak tenaga vokasi pertanian unggul melalui praktik langsung di Teaching Farm dan inovasi produk unit usaha kampus (TEFA).',
+        'judul' => 'Politeknik Pertanian Negeri Lembah Banua',
+        'subjudul' => 'Belajar di Lahan, Berkarya untuk Negeri. Pendidikan vokasi pertanian terapan berbasis Teaching Factory & Farm.',
         'cta_utama' => [
             'label' => 'Lihat Produk TEFA',
             'url' => '/produk',
@@ -123,6 +123,7 @@ return [
             ['label' => 'Beranda', 'href' => '/'],
             ['label' => 'Program Studi', 'href' => '/#program-studi'],
             ['label' => 'Katalog Produk TEFA', 'href' => '/produk'],
+            ['label' => 'Berita & Pengumuman', 'href' => '/berita'],
             ['label' => 'Fasilitas Kampus', 'href' => '/#fasilitas'],
         ],
     ],
