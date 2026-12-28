@@ -22,7 +22,7 @@
         <div class="md:col-span-3 flex flex-col gap-2">
             <h3 class="font-label text-label-lg text-on-primary">Tautan Cepat</h3>
             @foreach ($footer['tautan_cepat'] as $tautan)
-                <a href="{{ url($tautan['href']) }}" class="font-body text-body-md hover:text-on-primary py-1">{{ $tautan['label'] }}</a>
+                <a href="{{ url($tautan['href']) }}" class="inline-flex items-center min-h-11 font-body text-body-md hover:text-on-primary focus-visible:outline-2 focus-visible:outline-on-primary rounded">{{ $tautan['label'] }}</a>
             @endforeach
         </div>
     </div>
