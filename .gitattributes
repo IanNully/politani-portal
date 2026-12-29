@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Kecualikan ekspor desain Google Stitch (HTML base64) dari statistik bahasa GitHub
+# agar bar bahasa mencerminkan kode aplikasi (PHP, Blade, CSS, JavaScript).
+design/** linguist-documentation
