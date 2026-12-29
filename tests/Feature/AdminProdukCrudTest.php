@@ -160,4 +160,60 @@ class AdminProdukCrudTest extends TestCase
             ])
             ->assertSessionHasErrors(['harga', 'stok', 'kontak_wa', 'gambar']);
     }
+
+    public function test_form_ubah_produk_terisi_otomatis_dan_rollback_saat_validasi_gagal(): void
+    {
+        $admin = $this->admin();
+        $produk = Product::factory()->create([
+            'nama' => 'Kopi Arabika Lembah',
+            'kategori' => ProductCategory::PanganOlahan,
+            'nama_unit' => 'TEFA Pengolahan Pangan',
+            'harga' => 42000,
+            'satuan' => 'pack',
+            'stok' => 18,
+            'status' => ProductStatus::Available,
+            'unggulan' => true,
+            'deskripsi' => 'Deskripsi awal kopi arabika.',
+            'kontak_wa' => '6281234567890',
+        ]);
+
+        // 1. Halaman edit terisi otomatis tanpa atribut value="" duplikat.
+        $editResponse = $this->actingAs($admin)
+            ->get(route('admin.products.edit', $produk))
+            ->assertOk();
+
+        $html = $editResponse->getContent();
+        $this->assertIsString($html);
+        $this->assertStringNotContainsString('name="nama"'."\n".'            type="text"'."\n".'            value=""', $html);
+        $editResponse->assertSee('value="Kopi Arabika Lembah"', false);
+        $editResponse->assertSee('value="TEFA Pengolahan Pangan"', false);
+        $editResponse->assertSee('value="42000"', false);
+        $editResponse->assertSee('value="pack"', false);
+        $editResponse->assertSee('value="18"', false);
+        $editResponse->assertSee('value="6281234567890"', false);
+        $editResponse->assertSee('Deskripsi awal kopi arabika.');
+
+        // 2. Jika galat validasi saat update, nilai form kembali ke data awal database.
+        $gagalResponse = $this->actingAs($admin)
+            ->from(route('admin.products.edit', $produk))
+            ->followingRedirects()
+            ->put(route('admin.products.update', $produk), [
+                'nama' => 'Nama Baru Tidak Jadi',
+                'kategori' => ProductCategory::Saprotan->value,
+                'nama_unit' => 'Unit Baru',
+                'harga' => -5000,
+                'satuan' => 'karung',
+                'stok' => 99,
+                'status' => ProductStatus::Draft->value,
+                'deskripsi' => 'Deskripsi gagal simpan.',
+                'kontak_wa' => '12345',
+            ])
+            ->assertOk();
+
+        $gagalResponse->assertSee('value="Kopi Arabika Lembah"', false);
+        $gagalResponse->assertSee('value="42000"', false);
+        $gagalResponse->assertSee('Deskripsi awal kopi arabika.');
+        $gagalResponse->assertDontSee('value="Nama Baru Tidak Jadi"', false);
+        $gagalResponse->assertDontSee('Deskripsi gagal simpan.');
+    }
 }

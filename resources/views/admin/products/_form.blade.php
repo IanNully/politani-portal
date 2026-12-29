@@ -1,7 +1,14 @@
 @php
-    $urlLama = isset($produk) && $produk->path_gambar
+    $modeEdit = isset($produk);
+    $urlLama = $modeEdit && $produk->path_gambar
         ? \Illuminate\Support\Facades\Storage::url($produk->path_gambar)
         : '';
+
+    // Pada mode edit, jika validasi gagal nilai form dikembalikan ke data awal sebelum diubah.
+    $kategoriTerpilih = $modeEdit ? $produk->kategori->value : old('kategori', '');
+    $statusTerpilih = $modeEdit ? $produk->status->value : old('status', 'draft');
+    $deskripsiNilai = $modeEdit ? $produk->deskripsi : old('deskripsi', '');
+    $unggulanTerpilih = $modeEdit ? $produk->unggulan : (bool) old('unggulan', false);
 @endphp
 
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -10,6 +17,7 @@
             name="nama"
             label="Nama Produk"
             :value="$produk->nama ?? ''"
+            :use-old="! $modeEdit"
             placeholder="Contoh: Kopi Robusta Bubuk 200 g"
             required
         />
@@ -25,7 +33,7 @@
         >
             <option value="">Pilih kategori...</option>
             @foreach ($daftarKategori as $kategori)
-                <option value="{{ $kategori->value }}" @selected(old('kategori', isset($produk) ? $produk->kategori->value : '') === $kategori->value)>
+                <option value="{{ $kategori->value }}" @selected($kategoriTerpilih === $kategori->value)>
                     {{ $kategori->label() }}
                 </option>
             @endforeach
@@ -39,6 +47,7 @@
         name="nama_unit"
         label="Unit TEFA Pengelola"
         :value="$produk->nama_unit ?? ''"
+        :use-old="! $modeEdit"
         placeholder="Contoh: TEFA Pengolahan Pangan"
         required
     />
@@ -48,6 +57,7 @@
         type="number"
         label="Harga (Rupiah)"
         :value="$produk->harga ?? ''"
+        :use-old="! $modeEdit"
         min="0"
         step="1"
         placeholder="38000"
@@ -58,6 +68,7 @@
         name="satuan"
         label="Satuan Jual"
         :value="$produk->satuan ?? ''"
+        :use-old="! $modeEdit"
         placeholder="kg, pack, batang, sampel, hari"
         required
     />
@@ -67,6 +78,7 @@
         type="number"
         label="Stok / Kuota"
         :value="$produk->stok ?? 0"
+        :use-old="! $modeEdit"
         min="0"
         step="1"
         hint="Jika status Tersedia tetapi stok 0, sistem otomatis menyimpan sebagai Habis."
@@ -82,7 +94,7 @@
             class="w-full min-h-11 px-3.5 py-2.5 rounded-lg border bg-surface font-body text-body-md text-on-surface focus:outline-none focus:ring-2 {{ $errors->has('status') ? 'border-danger focus:border-danger focus:ring-danger/20' : 'border-outline focus:border-primary focus:ring-primary/20' }}"
         >
             @foreach ($daftarStatus as $status)
-                <option value="{{ $status->value }}" @selected(old('status', isset($produk) ? $produk->status->value : 'draft') === $status->value)>
+                <option value="{{ $status->value }}" @selected($statusTerpilih === $status->value)>
                     {{ $status->label() }}
                 </option>
             @endforeach
@@ -97,6 +109,7 @@
             name="kontak_wa"
             label="Nomor WhatsApp"
             :value="$produk->kontak_wa ?? ''"
+            :use-old="! $modeEdit"
             placeholder="081234567890 atau 6281234567890"
             hint="Awalan 0 otomatis diubah menjadi 62."
             required
@@ -112,7 +125,7 @@
             maxlength="3000"
             required
             class="w-full px-3.5 py-2.5 rounded-lg border bg-surface font-body text-body-md text-on-surface focus:outline-none focus:ring-2 {{ $errors->has('deskripsi') ? 'border-danger focus:border-danger focus:ring-danger/20' : 'border-outline focus:border-primary focus:ring-primary/20' }}"
-        >{{ old('deskripsi', $produk->deskripsi ?? '') }}</textarea>
+        >{{ $deskripsiNilai }}</textarea>
         @error('deskripsi')
             <p class="font-body text-label-sm text-danger">{{ $message }}</p>
         @enderror
@@ -149,7 +162,7 @@
                 type="checkbox"
                 name="unggulan"
                 value="1"
-                @checked(old('unggulan', $produk->unggulan ?? false))
+                @checked($unggulanTerpilih)
                 class="w-5 h-5 rounded border-outline text-primary focus:ring-primary"
             >
             <span>Tampilkan sebagai <strong>Produk Unggulan</strong> di Beranda</span>

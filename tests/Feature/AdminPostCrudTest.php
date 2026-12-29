@@ -130,4 +130,34 @@ class AdminPostCrudTest extends TestCase
             ])
             ->assertSessionHasErrors(['judul', 'jenis', 'isi', 'terbit_pada']);
     }
+
+    public function test_form_edit_publikasi_terisi_otomatis_dan_rollback_saat_validasi_gagal(): void
+    {
+        $admin = $this->buatAdmin();
+        $post = Post::factory()->berita()->create([
+            'judul' => 'Judul Awal Publikasi',
+            'isi' => 'Isi awal publikasi.',
+        ]);
+
+        $this->actingAs($admin)
+            ->get(route('admin.posts.edit', $post))
+            ->assertOk()
+            ->assertSee('value="Judul Awal Publikasi"', false)
+            ->assertSee('Isi awal publikasi.');
+
+        $this->actingAs($admin)
+            ->from(route('admin.posts.edit', $post))
+            ->followingRedirects()
+            ->put(route('admin.posts.update', $post), [
+                'judul' => 'Judul Gagal Update',
+                'jenis' => 'jenis_salah',
+                'isi' => 'Isi gagal update.',
+                'terbit_pada' => 'bukan-tanggal',
+            ])
+            ->assertOk()
+            ->assertSee('value="Judul Awal Publikasi"', false)
+            ->assertSee('Isi awal publikasi.')
+            ->assertDontSee('value="Judul Gagal Update"', false)
+            ->assertDontSee('Isi gagal update.');
+    }
 }

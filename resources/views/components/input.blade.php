@@ -1,13 +1,17 @@
 {{--
     Input form dengan label, petunjuk, dan pesan galat di dekat input (PRD §B.3).
-    Dipakai: <x-input name="name" label="Nama Produk" hint="Contoh: Kopi Robusta" />
-    Nilai lama (old) dan galat validasi diambil otomatis dari nama field.
+    Dipakai: <x-input name="name" label="Nama Produk" :value="$produk->nama ?? ''" />
+    Atur :use-old="false" pada form edit bila ingin nilai kembali ke data awal saat validasi gagal.
 --}}
-@props(['name', 'label', 'type' => 'text', 'hint' => null, 'icon' => null])
+@props(['name', 'label', 'type' => 'text', 'value' => null, 'useOld' => true, 'hint' => null, 'icon' => null])
 
 @php
     $id = 'input-' . $name;
     $hasError = $errors->has($name);
+    // Pada form edit, useOld=false mengembalikan nilai ke data awal database saat galat validasi.
+    $nilai = $type === 'password'
+        ? ''
+        : ($useOld ? old($name, $value) : $value);
 @endphp
 
 <div class="flex flex-col gap-1.5">
@@ -21,7 +25,7 @@
             id="{{ $id }}"
             name="{{ $name }}"
             type="{{ $type }}"
-            value="{{ $type === 'password' ? '' : old($name) }}"
+            value="{{ $nilai }}"
             @if ($hint || $hasError) aria-describedby="{{ $id }}-desc" @endif
             @if ($hasError) aria-invalid="true" @endif
             {{ $attributes->merge(['class' => 'w-full min-h-11 py-2.5 pr-3.5 rounded-lg bg-surface text-on-surface border font-body text-body-md placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none '
